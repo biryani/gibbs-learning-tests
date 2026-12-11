@@ -1,0 +1,8 @@
+clean beta= 0.5 d=1 k=2 W=3 Linf=1.563e-01 loss=-2.0595387077e+01 grad=7.6e-16 hmin=4.6e+00 it=2 newton t=0s
+clean beta= 0.5 d=2 k=3 W=5 Linf=9.782e-02 loss=-3.4341387975e+01 grad=2.4e-15 hmin=8.0e+00 it=6 newton t=6s
+clean beta= 0.5 d=3 k=4 W=7 Linf=5.677e-02 loss=-4.6268105983e+01 grad=3.0e-08 hmin=nan it=20 lbfgs t=3s
+clean beta= 0.5 d=4 k=5 W=9 Linf=3.649e-02 loss=-5.3967577994e+01 grad=7.5e-08 hmin=nan it=19 lbfgs t=142s
+clean beta= 1.0 d=1 k=2 W=3 Linf=6.006e-01 loss=-3.6784846971e+01 grad=1.2e-15 hmin=2.7e+00 it=2 newton t=1s
+clean beta= 1.0 d=2 k=3 W=5 Linf=6.738e-01 loss=-7.0829024473e+01 grad=7.2e-15 hmin=5.7e+00 it=8 newton t=14s
+clean beta= 1.0 d=3 k=4 W=7 Linf=6.614e-01 loss=-1.1999610912e+02 grad=1.6e-07 hmin=nan it=25 lbfgs t=6s
+clean beta= 1.0 d=4 k=5 W=9 Linf=6.072e-01 loss=-1.7858230494e+02 grad=7.6e-07 hmin=nan it=29 lbfgs t=318s

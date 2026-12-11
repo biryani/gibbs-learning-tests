@@ -61,7 +61,7 @@ L∞ error: solver point / worst case over feasible set.
 
 SDP sizes (n=12): k=2 → 135×135 PSD block, 18,225 real equalities; k=3 → 495×495, 245,025; k=4 → 1791×1791, 3,207,681. After eliminating equalities: 1 scalar variable + one block.
 
-## Operator score matching, clean critical TFIM g=1, n=12 (k = d+1)
+## Operator score matching, clean critical TFIM g=1, n=12 (k = d+1), damped Newton
 
 L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in brackets. `*` = re-solving from the true parameters found a different minimum.
 
@@ -74,13 +74,23 @@ L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in 
 | 4.0 | 3.6e+00 [W=3] | 3.7e+00 [W=5] | 3.9e+00 [W=7] |
 | 6.0 | 5.7e+00 [W=3] | 5.7e+00* [W=5] | 5.9e+00 [W=7] |
 
+## Operator score matching, clean critical TFIM g=1, n=12 (k = d+1), Newton d<=2 / L-BFGS d>=3
+
+L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in brackets. `*` = re-solving from the true parameters found a different minimum.
+
+| β | d=1 (k=2) | d=2 (k=3) | d=3 (k=4) | d=4 (k=5) |
+|---|---|---|---|---|
+| 0.5 | 1.6e-01 [W=3] | 9.8e-02 [W=5] | 5.7e-02 [W=7] | 3.6e-02 [W=9] |
+| 1.0 | 6.0e-01 [W=3] | 6.7e-01 [W=5] | 6.6e-01 [W=7] | 6.1e-01 [W=9] |
+
 ## Operator score matching, disordered NNN chain, n=12 (k = 2d+1)
 
 L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in brackets. `*` = re-solving from the true parameters found a different minimum.
 
-| β | d=1 (k=3) |
-|---|---|
-| 0.5 | 2.2e-01 [W=5] |
+| β | d=1 (k=3) | d=2 (k=5) |
+|---|---|---|
+| 0.5 | 2.2e-01 [W=5] | 9.6e-02 [W=9] |
+| 1.0 | 9.2e-01 [W=5] | 8.1e-01 [W=9] |
 
 ## OSM optimiser comparison: Adam vs damped Newton (clean TFIM, n=12)
 

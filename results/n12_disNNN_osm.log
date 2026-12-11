@@ -1,1 +1,4 @@
 dis beta= 0.5 d=1 k=3 W=5 Linf=2.240e-01 loss=-2.1932314263e+01 grad=1.1e-15 hmin=3.4e+00 it=2 t=4s
+dis beta= 0.5 d=2 k=5 W=9 Linf=9.594e-02 loss=-4.1459526698e+01 grad=2.5e-07 hmin=nan it=30 | from truth: Linf=9.594e-02 loss=-4.1459526698e+01 t=310s
+dis beta= 1.0 d=1 k=3 W=5 Linf=9.218e-01 loss=-4.0231904332e+01 grad=3.6e-15 hmin=8.6e-01 it=2 t=4s
+dis beta= 1.0 d=2 k=5 W=9 Linf=8.064e-01 loss=-9.3742004193e+01 grad=3.8e-07 hmin=nan it=65 | from truth: Linf=8.064e-01 loss=-9.3742004193e+01 t=772s

@@ -3,14 +3,20 @@ usage: sweep_osm.py {clean|dis} dmax betas outfile
   clean: critical TFIM g=1, variational set = geometrically 2-local Paulis (as in sweep.py)
   dis:   disordered NNN chain (seed 7), variational set = geometrically 3-local Paulis (as in sweep_dis.py)
 Matched operator size: strings in D^(d)H have span <= 1 + d*(s-1), s = span of the variational terms,
-so k = d+1 (clean) and k = 2d+1 (dis)."""
-import numpy as np, sys, json, time
+so k = d+1 (clean) and k = 2d+1 (dis).
+env: LBFGS_W (default 9): use L-BFGS when the largest window has >= this many sites, else damped Newton;
+     DMIN, INIT: start at depth DMIN from the theta stored for d=DMIN-1 in json file INIT;
+     PROCS: worker processes (default 8);
+     NOTRUTH=1 skips the re-solve from the true parameters."""
+import numpy as np, sys, json, time, os
 from eeb import tfim_terms, dense_from_terms, gibbs, geometrically_local
 from osm import OSM
 
 model, dmax = sys.argv[1], int(sys.argv[2])
 betas = [float(b) for b in sys.argv[3].split(",")]
 outf = sys.argv[4]
+dmin = int(os.environ.get('DMIN', '1'))     # start depth; DMIN>1 warm-starts from INIT json (theta at d=DMIN-1)
+PROCS = int(os.environ.get('PROCS', '8'))
 n = 12
 if model == "clean":
     terms, kv = tfim_terms(n, 1.0), 2
@@ -25,20 +31,24 @@ res = []
 for beta in betas:
     rho = gibbs(Hd, beta); truth = beta * u
     th = np.zeros(len(V))
-    for d in range(1, dmax + 1):
+    if dmin > 1:
+        prev = [r for r in json.load(open(os.environ['INIT'])) if r['beta'] == beta and r['d'] == dmin - 1]
+        th = np.array(prev[0]['theta'])
+    for d in range(dmin, dmax + 1):
         t0 = time.time()
         P = OSM(rho, n, V, d)
-        solve = P.solve_lbfgs if P.Wmax >= 9 else P.solve
-        th, info = solve(th)
+        solve = P.solve_lbfgs if P.Wmax >= int(os.environ.get('LBFGS_W', '9')) else P.solve
+        th, info = solve(th, procs=PROCS)
         o = dict(model=model, n=n, beta=beta, d=d, k_match=1 + d * (kv - 1), nV=len(V), n_dirs=len(P.dirs),
                  Wmax=int(P.Wmax), mat_dim=int(2 ** P.Wmax), linf=float(np.abs(th - truth).max()), **info)
-        if d > 1:   # diagnostic: is there a lower minimum near the truth?
-            th2, info2 = solve(truth.copy())
+        o['theta'] = th.tolist()
+        if d > 1 and os.environ.get('NOTRUTH') != '1':   # diagnostic: is there a lower minimum near the truth?
+            th2, info2 = solve(truth.copy(), procs=PROCS)
             o.update(loss_from_truth=info2["loss"], linf_from_truth=float(np.abs(th2 - truth).max()))
         o["time"] = time.time() - t0
         res.append(o)
         print(f"{model} beta={beta:4.1f} d={d} k={o['k_match']} W={P.Wmax} Linf={o['linf']:.3e} loss={o['loss']:.10e} "
-              f"grad={o['grad']:.1e} hmin={o['hess_min']:.1e} it={o['iters']}"
-              + (f" | from truth: Linf={o['linf_from_truth']:.3e} loss={o['loss_from_truth']:.10e}" if d > 1 else "")
+              f"grad={o['grad']:.1e} hmin={o['hess_min']:.1e} it={o['iters']} {o.get('optimizer','newton')}"
+              + (f" | from truth: Linf={o['linf_from_truth']:.3e} loss={o['loss_from_truth']:.10e}" if 'linf_from_truth' in o else "")
               + f" t={o['time']:.0f}s", flush=True)
         json.dump(res, open(outf, "w"), indent=1)

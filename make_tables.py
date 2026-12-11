@@ -74,7 +74,9 @@ if runs:
             "k=4 → 1791×1791, 3,207,681. After eliminating equalities: 1 scalar variable + one block.", ""]
 
 # ---------------- OSM ----------------
-for f, title in [("n12_g1_osm.json", "clean critical TFIM g=1, n=12 (k = d+1)"),
+for f, title in [("n12_g1_osm.json", "clean critical TFIM g=1, n=12 (k = d+1), damped Newton"),
+                 ("n12_g1_osm_d4.json", "clean critical TFIM g=1, n=12 (k = d+1), Newton d<=2 / L-BFGS d>=3"),
+                 ("n12_g1_osm_d5.json", "clean critical TFIM g=1, n=12, d=5 (k=6), L-BFGS warm-started from d=4"),
                  ("n12_disNNN_osm.json", "disordered NNN chain, n=12 (k = 2d+1)")]:
     runs = load(f)
     if not runs:
