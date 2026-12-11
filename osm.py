@@ -40,7 +40,8 @@ def reduced(rho, n, lo, W):
     return np.einsum('iajibj->ab', R, optimize=True)
 
 
-class Direction:
+class DirectionDense:
+    """Reference implementation with dense matrix products (used by test_osm_fast.py)."""
     def __init__(self, rho, n, m, a, V, d):
         # light cone of depth d: grow the interval by every variational term that overlaps it
         lo, hi = m, m
@@ -91,6 +92,105 @@ class Direction:
         g = np.zeros(len(th))
         for i, (x, v) in zip(self.idx, self.cols):
             g[i] = 2 * np.real(np.sum(v * M[self.ar, self.ar ^ x]))
+        return L, g
+
+
+_RHO_CACHE = {}
+
+
+def reduced_cached(rho, n, lo, W):
+    key = (id(rho), lo, W)
+    if key not in _RHO_CACHE:
+        _RHO_CACHE[key] = reduced(rho, n, lo, W)
+    return _RHO_CACHE[key]
+
+
+class Direction:
+    """Same loss/gradient as DirectionDense, but H and F are applied through their Pauli structure:
+    H = sum_x (flip mask x) h_x, with H[b^x, b] = h_x[b].  Products with H cost O(#masks * 4^W)
+    instead of O(8^W); the only dense matmul left is D @ rho.  The gradient only needs the entries
+    M[b, b^x] on the masks of the variational terms, computed as row/column dot products."""
+
+    def __init__(self, rho, n, m, a, V, d):
+        lo, hi = m, m
+        spans = [span(t) for t in V]
+        for _ in range(d):
+            nlo, nhi = lo, hi
+            for s0, s1 in spans:
+                if s1 >= lo and s0 <= hi:
+                    nlo, nhi = min(nlo, s0), max(nhi, s1)
+            lo, hi = nlo, nhi
+        self.lo, self.W = lo, hi - lo + 1
+        W, N = self.W, 2 ** self.W
+        self.rho = reduced_cached(rho, n, lo, W)
+        self.idx = np.array([i for i, (s0, s1) in enumerate(spans) if s0 >= lo and s1 <= hi])
+        groups = {}
+        for j, i in enumerate(self.idx):
+            x, v = pauli_cols(V[i][lo:hi + 1])
+            groups.setdefault(x, []).append((j, v))
+        self.masks = list(groups)
+        self.mask_j = [np.array([j for j, _ in groups[x]]) for x in self.masks]
+        self.mask_v = [np.array([v for _, v in groups[x]]) for x in self.masks]     # (n_terms_x, N)
+        fd = np.zeros(W, np.int64); fd[m - lo] = a
+        self.fx, self.fv = pauli_cols(fd)
+        self.ar = np.arange(N)
+        self.perm = {x: self.ar ^ x for x in self.masks + [self.fx]}
+        self.c = [(-1) ** (l + 1) / math.factorial(l) for l in range(d + 1)]
+        self.d = d
+
+    def _hx(self, th):
+        t = th[self.idx]
+        return [t[js] @ vs for js, vs in zip(self.mask_j, self.mask_v)]
+
+    def _comm(self, hx, B):
+        out = np.zeros_like(B)
+        for x, h in zip(self.masks, hx):
+            p = self.perm[x]
+            out += h[p][:, None] * B[p, :]
+            out -= B[:, p] * h[None, :]
+        return out
+
+    def _Fleft(self, B):   # F @ B
+        p = self.perm[self.fx]
+        return self.fv[p][:, None] * B[p, :]
+
+    def _Fright(self, B):  # B @ F
+        p = self.perm[self.fx]
+        return B[:, p] * self.fv[None, :]
+
+    def loss_grad(self, th, need_grad=True):
+        hx, rho, d, c = self._hx(th), self.rho, self.d, self.c
+        N = 2 ** self.W
+        F = np.zeros((N, N), complex); F[self.perm[self.fx], self.ar] = self.fv
+        B = [F]
+        D = np.zeros_like(F)
+        for l in range(1, d + 1):
+            Bl = self._comm(hx, B[-1])
+            D += c[l] * Bl
+            if l < d:
+                B.append(Bl)
+            del Bl
+        Dr = D @ rho
+        FD = self._Fleft(D) - self._Fright(D)
+        L = np.real(np.vdot(D, Dr)) - 2 * np.real(np.sum(rho.T * FD))
+        del FD
+        if not need_grad:
+            return L, None
+        Y = Dr - (self._Fleft(rho) - self._Fright(rho))
+        del Dr, D
+        mvec = [np.zeros(N, complex) for _ in self.masks]
+        A = c[d] * Y
+        for l in range(d, 0, -1):
+            if l < d:
+                A = c[l] * Y + self._comm(hx, A)
+            P, Ac = B[l - 1], A.conj()
+            for k, x in enumerate(self.masks):
+                p = self.perm[x]
+                # M = P A^dag - A^dag P ;  M[b, b^x]
+                mvec[k] += np.sum(P * Ac[p, :], axis=1) - np.sum(Ac * P[:, p], axis=0)
+        g = np.zeros(len(th))
+        for k, (js, vs) in enumerate(zip(self.mask_j, self.mask_v)):
+            g[self.idx[js]] = 2 * np.real(vs @ mvec[k])
         return L, g
 
 

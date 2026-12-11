@@ -72,6 +72,15 @@ L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in 
 | 2.0 | 1.6e+00 [W=3] | 1.7e+00 [W=5] | 1.9e+00 [W=7] |
 | 3.0 | 2.6e+00 [W=3] | 2.7e+00 [W=5] | 2.9e+00 [W=7] |
 | 4.0 | 3.6e+00 [W=3] | 3.7e+00 [W=5] | 3.9e+00 [W=7] |
+| 6.0 | 5.7e+00 [W=3] | 5.7e+00* [W=5] | 5.9e+00 [W=7] |
+
+## Operator score matching, disordered NNN chain, n=12 (k = 2d+1)
+
+L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in brackets. `*` = re-solving from the true parameters found a different minimum.
+
+| β | d=1 (k=3) |
+|---|---|
+| 0.5 | 2.2e-01 [W=5] |
 
 ## OSM optimiser comparison: Adam vs damped Newton (clean TFIM, n=12)
 
@@ -81,6 +90,7 @@ L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in 
 | 0.5 | 2 | 9.8e-02 | 9.8e-02 | 1.4e-05 | 4.8e-04 | 6s | 99s |
 | 0.5 | 3 | 5.7e-02 | 5.7e-02 | 5.1e-04 | 3.0e-02 | 102s | 1658s |
 | 1.0 | 1 | 6.0e-01 | 6.0e-01 | 5.0e-05 | 1.3e-03 | 1s | 138s |
+| 1.0 | 2 | 6.7e-01 | 6.7e-01 | 6.7e-04 | 4.1e-02 | 23s | 265s |
 
 Adam: 10000 steps, lr=0.03 decaying as lr/sqrt(1+t/1000), started from θ=0.
 

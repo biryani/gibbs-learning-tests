@@ -13,3 +13,6 @@ clean beta= 3.0 d=3 k=4 W=7 Linf=2.873e+00 loss=-1.7325471410e+02 grad=2.7e-14 h
 clean beta= 4.0 d=1 k=2 W=3 Linf=3.633e+00 loss=-4.8363514850e+01 grad=1.5e-15 hmin=1.3e+00 it=2 t=1s
 clean beta= 4.0 d=2 k=3 W=5 Linf=3.734e+00 loss=-1.0284312147e+02 grad=8.8e-15 hmin=7.2e+00 it=7 | from truth: Linf=3.734e+00 loss=-1.0284312147e+02 t=37s
 clean beta= 4.0 d=3 k=4 W=7 Linf=3.877e+00 loss=-1.7742801514e+02 grad=2.3e-14 hmin=1.9e+01 it=8 | from truth: Linf=3.877e+00 loss=-1.7742801514e+02 t=659s
+clean beta= 6.0 d=1 k=2 W=3 Linf=5.652e+00 loss=-4.9471017484e+01 grad=1.7e-15 hmin=1.1e+00 it=2 t=1s
+clean beta= 6.0 d=2 k=3 W=5 Linf=5.743e+00 loss=-1.0598874732e+02 grad=6.7e-15 hmin=6.9e+00 it=8 | from truth: Linf=5.867e+00 loss=-1.0444149159e+02 t=44s
+clean beta= 6.0 d=3 k=4 W=7 Linf=5.879e+00 loss=-1.8105940008e+02 grad=1.7e-14 hmin=1.9e+01 it=8 | from truth: Linf=5.879e+00 loss=-1.8105940008e+02 t=733s
