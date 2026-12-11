@@ -4,3 +4,14 @@ dis beta= 1.0 d=1 k=3 W=5 Linf=9.218e-01 loss=-4.0231904332e+01 grad=3.6e-15 hmi
 dis beta= 1.0 d=2 k=5 W=9 Linf=8.064e-01 loss=-9.3742004193e+01 grad=3.8e-07 hmin=nan it=65 | from truth: Linf=8.064e-01 loss=-9.3742004193e+01 t=772s
 dis beta= 2.0 d=1 k=3 W=5 Linf=2.317e+00 loss=-4.7138508724e+01 grad=3.0e-15 hmin=1.6e-01 it=2 t=13s
 STOPPED (by request)
+RESUMED 2026-12-10 (APPEND=1)
+Traceback (most recent call last):
+  File "/home/abhijith/Code/gibbs-learning-tests/sweep_osm.py", line 41, in <module>
+    th = np.array(done[0]['theta']); continue
+                  ~~~~~~~^^^^^^^^^
+KeyError: 'theta'
+RESUMED again (theta-less records are recomputed)
+dis beta= 2.0 d=1 k=3 W=5 Linf=2.317e+00 loss=-4.7138508724e+01 grad=2.0e-15 hmin=1.6e-01 it=2 newton t=1s
+dis beta= 2.0 d=2 k=5 W=9 Linf=2.093e+00 loss=-1.1598901509e+02 grad=3.0e-07 hmin=nan it=122 lbfgs | from truth: Linf=2.093e+00 loss=-1.1598901509e+02 t=964s
+dis beta= 3.0 d=1 k=3 W=5 Linf=3.472e+00 loss=-4.7833703925e+01 grad=2.0e-15 hmin=5.7e-02 it=2 newton t=1s
+STOPPED (by request)

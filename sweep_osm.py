@@ -7,7 +7,8 @@ so k = d+1 (clean) and k = 2d+1 (dis).
 env: LBFGS_W (default 9): use L-BFGS when the largest window has >= this many sites, else damped Newton;
      DMIN, INIT: start at depth DMIN from the theta stored for d=DMIN-1 in json file INIT;
      PROCS: worker processes (default 8);
-     NOTRUTH=1 skips the re-solve from the true parameters."""
+     NOTRUTH=1 skips the re-solve from the true parameters;
+     APPEND=1 keeps the records already in outfile, skips their (beta, d) and warm-starts from their theta."""
 import numpy as np, sys, json, time, os
 from eeb import tfim_terms, dense_from_terms, gibbs, geometrically_local
 from osm import OSM
@@ -27,7 +28,7 @@ V = geometrically_local(n, kv)
 codes = {tuple(d): c for d, c in terms}
 u = np.array([codes.get(tuple(d), 0.0) for d in V])
 Hd = dense_from_terms(n, terms)
-res = []
+res = json.load(open(outf)) if os.environ.get('APPEND') == '1' and os.path.exists(outf) else []
 for beta in betas:
     rho = gibbs(Hd, beta); truth = beta * u
     th = np.zeros(len(V))
@@ -35,6 +36,9 @@ for beta in betas:
         prev = [r for r in json.load(open(os.environ['INIT'])) if r['beta'] == beta and r['d'] == dmin - 1]
         th = np.array(prev[0]['theta'])
     for d in range(dmin, dmax + 1):
+        done = [r for r in res if r['beta'] == beta and r['d'] == d]
+        if done and 'theta' in done[0]:           # APPEND: already computed, just carry theta forward
+            th = np.array(done[0]['theta']); continue
         t0 = time.time()
         P = OSM(rho, n, V, d)
         solve = P.solve_lbfgs if P.Wmax >= int(os.environ.get('LBFGS_W', '9')) else P.solve
@@ -46,7 +50,7 @@ for beta in betas:
             th2, info2 = solve(truth.copy(), procs=PROCS)
             o.update(loss_from_truth=info2["loss"], linf_from_truth=float(np.abs(th2 - truth).max()))
         o["time"] = time.time() - t0
-        res.append(o)
+        res = [r for r in res if not (r['beta'] == beta and r['d'] == d)] + [o]   # replace a theta-less record
         print(f"{model} beta={beta:4.1f} d={d} k={o['k_match']} W={P.Wmax} Linf={o['linf']:.3e} loss={o['loss']:.10e} "
               f"grad={o['grad']:.1e} hmin={o['hess_min']:.1e} it={o['iters']} {o.get('optimizer','newton')}"
               + (f" | from truth: Linf={o['linf_from_truth']:.3e} loss={o['loss_from_truth']:.10e}" if 'linf_from_truth' in o else "")

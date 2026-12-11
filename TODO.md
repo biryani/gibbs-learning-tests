@@ -1,6 +1,6 @@
 # State of the exploration and what is left to do
 
-Last updated 2026-12-10. All computations were stopped on request. Every result produced so far is
+Last updated 2026-12-10 (second session). All computations were stopped on request. Every result produced so far is
 in `results/`, and the tables in `RESULTS.md` are regenerated with `python make_tables.py`.
 
 ## Where things stand
@@ -20,12 +20,11 @@ in `results/`, and the tables in `RESULTS.md` are regenerated with `python make_
   - each case also re-solved from the true parameters (non-convexity check).
 - **Clean TFIM, n = 12, L-BFGS for d ≥ 3** (`n12_g1_osm_d4.json`; parameter vectors are stored in the
   JSON):
-  - d = 4 (k = 5) done at β = 0.5 and 1;
-  - stopped during β = 2.
+  - d = 4 (k = 5) done at all β ∈ {0.5, 1, 2, 3, 4, 6}. For β ≥ 2 the error is still ≈ β at d = 4.
 - **Disordered NNN, n = 12** (`n12_disNNN_osm.json`):
   - d = 1, 2 (k = 3, 5) done at β = 0.5 and 1;
-  - β = 2 has d = 1 only;
-  - stopped during β = 2, d = 2.
+  - β = 2: d = 1, 2 done (d = 2 re-solved from the truth too: same minimum);
+  - β = 3 has d = 1 only; stopped during β = 3, d = 2. β = 4, 6 not started.
 - **Adam vs Newton** (`n12_g1_adam.json`):
   - done at β = 0.5 (d = 1–3) and β = 1 (d = 1–2), then abandoned;
   - Adam always reached the same minimiser as Newton (to 1e-5–7e-4) but was 10–16× slower.
@@ -50,18 +49,18 @@ in `results/`, and the tables in `RESULTS.md` are regenerated with `python make_
   - The test machine has 8 GB of RAM, so run W ≥ 11 with PROCS ≤ 4.
 
 ## To do
-1. **Finish the OSM sweeps.** Each run writes `theta`, so later depths can warm-start:
+1. **Finish the disordered OSM sweep** (clean d ≤ 4 is done). `APPEND=1` resumes into the same file,
+   skipping finished (β, d) and warm-starting from their `theta`:
    ```bash
-   OMP_NUM_THREADS=1 LBFGS_W=7 NOTRUTH=1 python sweep_osm.py clean 4 2,3,4,6 results/n12_g1_osm_d4_rest.json
-   OMP_NUM_THREADS=1 python sweep_osm.py dis 2 2,3,4,6 results/n12_disNNN_osm_rest.json
+   OMP_NUM_THREADS=1 APPEND=1 python sweep_osm.py dis 2 3,4,6 results/n12_disNNN_osm.json
    ```
-   Note: `sweep_osm.py` overwrites its output file, so use new file names as above and add them to
-   `make_tables.py`. Alternatively, add an append mode.
+   Each d = 2 solve (W = 9, with the truth re-solve) took ~16 min at β = 2 on a 20-thread i7-12700F.
 2. **d = 5 / k = 6 on the clean chain:**
    ```bash
    DMIN=5 INIT=results/n12_g1_osm_d4.json PROCS=4 LBFGS_W=7 NOTRUTH=1 python sweep_osm.py clean 5 0.5,1 results/n12_g1_osm_d5.json
    ```
-   Expect hours per β.
+   Expect hours per β. A 2026-12-10 attempt with PROCS=6 was stopped after 12 min, before finishing
+   any iteration. Its workers used ~7 GB, so close other memory-heavy programs first on a 16 GB machine.
 3. **Larger d at small n**, to locate the d needed for 1% error as a function of β on the clean chain.
    Example: n = 8, d up to ~15. Compare with the paper's d_1% ∝ β.
 4. **SDP at k = 5 on the disordered chain** (n = 12: block of about 3078), to match OSM d = 2 (k = 5)
@@ -91,4 +90,5 @@ in `results/`, and the tables in `RESULTS.md` are regenerated with `python make_
   - `NOTRUTH`: skip the re-solve from the true parameters.
   - `DMIN`, `INIT`: warm-start at a given depth from a previous JSON.
   - `PROCS`: number of worker processes.
+  - `APPEND=1`: keep the records already in the output file and resume (records without `theta` are recomputed).
 - **Threads:** set `OMP_NUM_THREADS=1` for multi-process runs.

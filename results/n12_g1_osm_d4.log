@@ -10,3 +10,17 @@ clean beta= 2.0 d=1 k=2 W=3 Linf=1.624e+00 loss=-4.5085589995e+01 grad=1.2e-15 h
 clean beta= 2.0 d=2 k=3 W=5 Linf=1.739e+00 loss=-9.3183419653e+01 grad=7.6e-15 hmin=7.9e+00 it=8 newton t=9s
 clean beta= 2.0 d=3 k=4 W=7 Linf=1.857e+00 loss=-1.6352360043e+02 grad=1.3e-07 hmin=nan it=34 lbfgs t=5s
 STOPPED (by request)
+RESUMED 2026-12-10 (APPEND=1)
+clean beta= 2.0 d=4 k=5 W=9 Linf=1.896e+00 loss=-2.6496184161e+02 grad=8.0e-07 hmin=nan it=40 lbfgs t=128s
+clean beta= 3.0 d=1 k=2 W=3 Linf=2.628e+00 loss=-4.7302911302e+01 grad=2.0e-15 hmin=1.4e+00 it=2 newton t=0s
+clean beta= 3.0 d=2 k=3 W=5 Linf=2.736e+00 loss=-9.9710704358e+01 grad=8.6e-15 hmin=7.5e+00 it=8 newton t=1s
+clean beta= 3.0 d=3 k=4 W=7 Linf=2.873e+00 loss=-1.7325471410e+02 grad=1.7e-07 hmin=nan it=34 lbfgs t=1s
+clean beta= 3.0 d=4 k=5 W=9 Linf=2.926e+00 loss=-2.8297390389e+02 grad=1.9e-07 hmin=nan it=52 lbfgs t=178s
+clean beta= 4.0 d=1 k=2 W=3 Linf=3.633e+00 loss=-4.8363514850e+01 grad=1.8e-15 hmin=1.3e+00 it=2 newton t=0s
+clean beta= 4.0 d=2 k=3 W=5 Linf=3.734e+00 loss=-1.0284312147e+02 grad=1.2e-14 hmin=7.2e+00 it=7 newton t=3s
+clean beta= 4.0 d=3 k=4 W=7 Linf=3.877e+00 loss=-1.7742801514e+02 grad=1.2e-07 hmin=nan it=35 lbfgs t=4s
+clean beta= 4.0 d=4 k=5 W=9 Linf=3.922e+00 loss=-2.8777345843e+02 grad=1.6e-06 hmin=nan it=46 lbfgs t=391s
+clean beta= 6.0 d=1 k=2 W=3 Linf=5.652e+00 loss=-4.9471017484e+01 grad=1.4e-15 hmin=1.1e+00 it=2 newton t=0s
+clean beta= 6.0 d=2 k=3 W=5 Linf=5.743e+00 loss=-1.0598874732e+02 grad=1.0e-14 hmin=6.9e+00 it=8 newton t=4s
+clean beta= 6.0 d=3 k=4 W=7 Linf=5.879e+00 loss=-1.8105940008e+02 grad=7.0e-07 hmin=nan it=33 lbfgs t=5s
+clean beta= 6.0 d=4 k=5 W=9 Linf=5.923e+00 loss=-2.9082588093e+02 grad=4.3e-07 hmin=nan it=49 lbfgs t=218s

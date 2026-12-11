@@ -82,7 +82,10 @@ L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in 
 |---|---|---|---|---|
 | 0.5 | 1.6e-01 [W=3] | 9.8e-02 [W=5] | 5.7e-02 [W=7] | 3.6e-02 [W=9] |
 | 1.0 | 6.0e-01 [W=3] | 6.7e-01 [W=5] | 6.6e-01 [W=7] | 6.1e-01 [W=9] |
-| 2.0 | 1.6e+00 [W=3] | 1.7e+00 [W=5] | 1.9e+00 [W=7] |  |
+| 2.0 | 1.6e+00 [W=3] | 1.7e+00 [W=5] | 1.9e+00 [W=7] | 1.9e+00 [W=9] |
+| 3.0 | 2.6e+00 [W=3] | 2.7e+00 [W=5] | 2.9e+00 [W=7] | 2.9e+00 [W=9] |
+| 4.0 | 3.6e+00 [W=3] | 3.7e+00 [W=5] | 3.9e+00 [W=7] | 3.9e+00 [W=9] |
+| 6.0 | 5.7e+00 [W=3] | 5.7e+00 [W=5] | 5.9e+00 [W=7] | 5.9e+00 [W=9] |
 
 ## Operator score matching, disordered NNN chain, n=12 (k = 2d+1)
 
@@ -92,7 +95,8 @@ L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in 
 |---|---|---|
 | 0.5 | 2.2e-01 [W=5] | 9.6e-02 [W=9] |
 | 1.0 | 9.2e-01 [W=5] | 8.1e-01 [W=9] |
-| 2.0 | 2.3e+00 [W=5] |  |
+| 2.0 | 2.3e+00 [W=5] | 2.1e+00 [W=9] |
+| 3.0 | 3.5e+00 [W=5] |  |
 
 ## OSM optimiser comparison: Adam vs damped Newton (clean TFIM, n=12)
 
