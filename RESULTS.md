@@ -71,6 +71,7 @@ L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in 
 | 1.0 | 6.0e-01 [W=3] | 6.7e-01 [W=5] | 6.6e-01 [W=7] |
 | 2.0 | 1.6e+00 [W=3] | 1.7e+00 [W=5] | 1.9e+00 [W=7] |
 | 3.0 | 2.6e+00 [W=3] | 2.7e+00 [W=5] | 2.9e+00 [W=7] |
+| 4.0 | 3.6e+00 [W=3] | 3.7e+00 [W=5] | 3.9e+00 [W=7] |
 
 ## OSM optimiser comparison: Adam vs damped Newton (clean TFIM, n=12)
 
@@ -78,6 +79,8 @@ L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in 
 |---|---|---|---|---|---|---|---|
 | 0.5 | 1 | 1.6e-01 | 1.6e-01 | 4.6e-05 | 1.9e-03 | 1s | 123s |
 | 0.5 | 2 | 9.8e-02 | 9.8e-02 | 1.4e-05 | 4.8e-04 | 6s | 99s |
+| 0.5 | 3 | 5.7e-02 | 5.7e-02 | 5.1e-04 | 3.0e-02 | 102s | 1658s |
+| 1.0 | 1 | 6.0e-01 | 6.0e-01 | 5.0e-05 | 1.3e-03 | 1s | 138s |
 
 Adam: 10000 steps, lr=0.03 decaying as lr/sqrt(1+t/1000), started from θ=0.
 
