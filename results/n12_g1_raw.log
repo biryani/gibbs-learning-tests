@@ -1,0 +1,24 @@
+g=1.0 beta= 0.500 k=1 r=   36  b*=0.525475  b_lo-β=-2.91e-02 b_hi-β=+7.07e-02  zm=0 gap0=2e-02 maxλ=1.51e-02 dropped=0 δmin=2.5e-01 nclip=0 in=1 dirErr=6.9e-09 t=0s
+g=1.0 beta= 0.500 k=2 r=  135  b*=0.500000  b_lo-β=-8.47e-07 b_hi-β=+1.01e-06  zm=1 gap0=3e-03 maxλ=1.20e-08 dropped=0 δmin=1.1e-01 nclip=0 in=1 dirErr=1.9e-14 t=1s
+g=1.0 beta= 0.500 k=3 r=  495  b*=0.500000  interval=None  zm=2 gap0=7e-04 maxλ=-5.18e-15 dropped=0 δmin=3.2e-02 nclip=0 in=0 dirErr=1.4e-14 t=8s
+g=1.0 beta= 0.500 k=4 r= 1791  b*=0.500000  interval=None  zm=3 gap0=2e-04 maxλ=-1.17e-13 dropped=0 δmin=8.6e-03 nclip=0 in=0 dirErr=1.7e-14 t=170s
+g=1.0 beta= 1.000 k=1 r=   36  b*=1.196187  b_lo-β=-1.08e-01 b_hi-β=+3.96e-01  zm=0 gap0=2e-02 maxλ=7.05e-02 dropped=0 δmin=5.0e-02 nclip=0 in=1 dirErr=1.6e-10 t=0s
+g=1.0 beta= 1.000 k=2 r=  135  b*=1.000011  b_lo-β=-1.88e-04 b_hi-β=+2.11e-04  zm=1 gap0=4e-03 maxλ=6.97e-06 dropped=0 δmin=1.7e-02 nclip=0 in=1 dirErr=2.7e-14 t=1s
+g=1.0 beta= 1.000 k=3 r=  495  b*=1.000000  b_lo-β=-4.06e-09 b_hi-β=+4.23e-09  zm=2 gap0=8e-04 maxλ=4.40e-11 dropped=0 δmin=1.4e-03 nclip=0 in=1 dirErr=6.4e-14 t=12s
+g=1.0 beta= 1.000 k=4 r= 1791  b*=1.000000  interval=None  zm=3 gap0=2e-04 maxλ=-1.74e-13 dropped=0 δmin=1.1e-04 nclip=0 in=0 dirErr=3.1e-14 t=145s
+g=1.0 beta= 2.000 k=1 r=   36  b*=3.151992  b_lo-β=-2.83e-01 b_hi-β=+2.39e+00  zm=0 gap0=1e-02 maxλ=2.44e-01 dropped=0 δmin=5.1e-03 nclip=0 in=1 dirErr=5.6e-11 t=0s
+g=1.0 beta= 2.000 k=2 r=  135  b*=2.000412  b_lo-β=-5.49e-03 b_hi-β=+6.28e-03  zm=1 gap0=3e-03 maxλ=5.92e-04 dropped=0 δmin=5.4e-04 nclip=0 in=1 dirErr=2.5e-13 t=1s
+g=1.0 beta= 2.000 k=3 r=  495  b*=2.000000  b_lo-β=-7.86e-07 b_hi-β=+8.16e-07  zm=2 gap0=7e-04 maxλ=7.59e-08 dropped=0 δmin=7.1e-06 nclip=0 in=1 dirErr=5.5e-13 t=14s
+g=1.0 beta= 2.000 k=4 r= 1791  b*=2.000000  b_lo-β=-3.73e-09 b_hi-β=+3.72e-09  zm=3 gap0=2e-04 maxλ=8.25e-12 dropped=0 δmin=4.7e-08 nclip=0 in=1 dirErr=3.3e-13 t=236s
+g=1.0 beta= 3.000 k=1 r=   36  b*=10.984255  b_lo-β=-6.70e-01 b_hi-β=+2.32e+01  zm=0 gap0=1e-02 maxλ=7.36e-01 dropped=0 δmin=1.5e-03 nclip=0 in=1 dirErr=4.5e-11 t=0s
+g=1.0 beta= 3.000 k=2 r=  135  b*=3.001515  b_lo-β=-7.25e-03 b_hi-β=+1.02e-02  zm=1 gap0=3e-03 maxλ=1.44e-03 dropped=0 δmin=2.5e-05 nclip=0 in=1 dirErr=1.4e-12 t=1s
+g=1.0 beta= 3.000 k=3 r=  495  b*=3.000000  b_lo-β=-5.78e-06 b_hi-β=+5.95e-06  zm=2 gap0=6e-04 maxλ=9.53e-07 dropped=0 δmin=1.3e-07 nclip=0 in=1 dirErr=1.1e-12 t=12s
+g=1.0 beta= 3.000 k=4 r= 1791  b*=51.994489  interval=None  zm=3 gap0=2e-07 maxλ=-2.60e+02 dropped=0 δmin=-7.7e-08 nclip=7 in=0 dirErr=1.6e-12 t=138s
+g=1.0 beta= 4.000 k=1 r=   36  b*=nan  interval=None  zm=0 gap0=9e-03 maxλ=nan dropped=0 δmin=7.2e-04 nclip=0 in=0 dirErr=2.3e-10 t=0s
+g=1.0 beta= 4.000 k=2 r=  135  b*=4.001786  b_lo-β=-5.07e-03 b_hi-β=+8.61e-03  zm=1 gap0=2e-03 maxλ=1.51e-03 dropped=0 δmin=1.7e-06 nclip=0 in=1 dirErr=4.3e-12 t=1s
+g=1.0 beta= 4.000 k=3 r=  495  b*=4.000000  b_lo-β=-8.10e-06 b_hi-β=+8.57e-06  zm=2 gap0=7e-04 maxλ=1.84e-06 dropped=0 δmin=6.0e-09 nclip=0 in=1 dirErr=3.9e-12 t=14s
+g=1.0 beta= 4.000 k=4 r= 1791  b*=66.037030  interval=None  zm=3 gap0=3e-07 maxλ=-2.58e+02 dropped=0 δmin=-1.5e-05 nclip=23 in=0 dirErr=3.7e-12 t=137s
+g=1.0 beta= 6.000 k=1 r=   36  b*=nan  interval=None  zm=0 gap0=8e-03 maxλ=nan dropped=0 δmin=2.7e-04 nclip=0 in=0 dirErr=5.7e-10 t=0s
+g=1.0 beta= 6.000 k=2 r=  135  b*=6.001877  b_lo-β=-2.93e-03 b_hi-β=+6.68e-03  zm=1 gap0=2e-03 maxλ=1.50e-03 dropped=0 δmin=4.8e-08 nclip=0 in=1 dirErr=2.7e-11 t=1s
+g=1.0 beta= 6.000 k=3 r=  495  b*=94.539385  interval=None  zm=2 gap0=9e-07 maxλ=-2.51e+02 dropped=0 δmin=-6.0e-07 nclip=3 in=0 dirErr=5.6e-12 t=9s
+g=1.0 beta= 6.000 k=4 r= 1791  b*=74.091475  interval=None  zm=1 gap0=1e-10 maxλ=-2.46e+02 dropped=96 δmin=-2.8e-05 nclip=27 in=0 dirErr=6.8e-12 t=161s

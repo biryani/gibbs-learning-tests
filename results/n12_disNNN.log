@@ -1,0 +1,26 @@
+n=12 params {"J": [1.075, 1.238, 1.165, 0.835, 0.88, 1.224, 0.703, 1.193, 1.178, 0.981, 0.882], "K": [0.184, 0.176, 0.234, 0.251, 0.266, 0.399, 0.338, 0.287, 0.397, 0.165], "g": [0.364, 0.545, 0.318, 0.314, 0.506, 0.486, 0.667, 0.552, 0.506, 0.499, 0.399, 0.305]}
+spectrum: E1-E0=3.12e-06  E2-E0=2.024  bandwidth=24.59
+beta=0.5 k=1 r=36 nV=495  null dim 94
+beta= 0.5 k=2 | SDP: 135x135 PSD block, 495 vars, 18225 eq | reduced block 135 (zm=0, dropped=0) | Linf(sol)=4.65e-04 Linf(worst)=1.89e-03 in=1 gramgap=3e-05 maxλ=5.0e-05 δmin=1.3e-01 t=3s
+beta= 0.5 k=3 | SDP: 495x495 PSD block, 495 vars, 245025 eq | reduced block 494 (zm=1, dropped=0) | Linf(sol)=3.15e-07 Linf(worst)=2.79e-06 in=1 gramgap=2e-05 maxλ=1.2e-07 δmin=4.8e-02 t=23s
+beta= 0.5 k=4 | SDP: 1791x1791 PSD block, 495 vars, 3207681 eq | reduced block 1790 (zm=1, dropped=0) | Linf(sol)=2.72e-09 Linf(worst)=2.90e-08 in=1 gramgap=1e-05 maxλ=1.4e-09 δmin=1.4e-02 t=512s
+beta=1.0 k=1 r=36 nV=495  null dim 84
+beta= 1.0 k=2 | SDP: 135x135 PSD block, 495 vars, 18225 eq | reduced block 135 (zm=0, dropped=0) | Linf(sol)=1.46e-03 Linf(worst)=7.64e-03 in=1 gramgap=6e-07 maxλ=3.0e-04 δmin=1.5e-02 t=2s
+beta= 1.0 k=3 | SDP: 495x495 PSD block, 495 vars, 245025 eq | reduced block 494 (zm=1, dropped=0) | Linf(sol)=1.30e-05 Linf(worst)=1.24e-04 in=1 gramgap=8e-07 maxλ=7.0e-06 δmin=2.1e-03 t=23s
+beta= 1.0 k=4 | SDP: 1791x1791 PSD block, 495 vars, 3207681 eq | reduced block 1790 (zm=1, dropped=0) | Linf(sol)=9.36e-08 Linf(worst)=1.62e-06 in=1 gramgap=4e-07 maxλ=1.4e-07 δmin=2.3e-04 t=531s
+beta=2.0 k=1 r=36 nV=495  null dim 90
+beta= 2.0 k=2 | SDP: 135x135 PSD block, 495 vars, 18225 eq | reduced block 135 (zm=0, dropped=0) | Linf(sol)=5.88e-03 Linf(worst)=4.53e-02 in=1 gramgap=3e-10 maxλ=5.9e-04 δmin=2.6e-04 t=4s
+beta= 2.0 k=3 | SDP: 495x495 PSD block, 495 vars, 245025 eq | reduced block 494 (zm=1, dropped=0) | Linf(sol)=1.36e-04 Linf(worst)=1.95e-03 in=1 gramgap=4e-10 maxλ=4.5e-05 δmin=5.0e-06 t=50s
+beta= 2.0 k=4 | SDP: 1791x1791 PSD block, 495 vars, 3207681 eq | reduced block 1790 (zm=1, dropped=0) | Linf(sol)=4.60e-06 Linf(worst)=8.94e-05 in=1 gramgap=4e-10 maxλ=3.1e-06 δmin=1.0e-07 t=1197s
+beta=3.0 k=1 r=36 nV=495  null dim 92
+beta= 3.0 k=2 | SDP: 135x135 PSD block, 495 vars, 18225 eq | reduced block 135 (zm=0, dropped=0) | Linf(sol)=2.86e-02 Linf(worst)=1.21e-01 in=1 gramgap=2e-12 maxλ=5.5e-04 δmin=8.4e-06 t=4s
+beta= 3.0 k=3 | SDP: 495x495 PSD block, 495 vars, 245025 eq | reduced block 494 (zm=1, dropped=0) | Linf(sol)=1.24e-03 Linf(worst)=7.79e-03 in=1 gramgap=7e-12 maxλ=5.1e-05 δmin=2.3e-08 t=37s
+beta= 3.0 k=4 | SDP: 1791x1791 PSD block, 495 vars, 3207681 eq | reduced block 1790 (zm=1, dropped=0) | Linf(sol)=6.34e+01 Linf(worst)=n/a in=0 gramgap=7e-12 maxλ=-2.9e+02 δmin=-1.8e-07 t=396s
+beta=4.0 k=1 r=36 nV=495  null dim 92
+beta= 4.0 k=2 | SDP: 135x135 PSD block, 495 vars, 18225 eq | reduced block 135 (zm=0, dropped=0) | Linf(sol)=7.29e-02 Linf(worst)=2.76e-01 in=1 gramgap=4e-14 maxλ=4.7e-04 δmin=1.2e-06 t=3s
+beta= 4.0 k=3 | SDP: 495x495 PSD block, 495 vars, 245025 eq | reduced block 494 (zm=1, dropped=0) | Linf(sol)=7.15e+01 Linf(worst)=n/a in=0 gramgap=7e-13 maxλ=-2.2e+02 δmin=-4.5e-08 t=20s
+beta= 4.0 k=4 | SDP: 1791x1791 PSD block, 495 vars, 3207681 eq | reduced block 1789 (zm=2, dropped=0) | Linf(sol)=7.70e+01 Linf(worst)=n/a in=0 gramgap=9e-13 maxλ=-3.2e+02 δmin=-9.2e-06 t=344s
+beta=6.0 k=1 r=36 nV=495  null dim 98
+beta=6.0 k=2 r=135 nV=495  null dim 3
+beta= 6.0 k=3 | SDP: 495x495 PSD block, 495 vars, 245025 eq | reduced block 494 (zm=1, dropped=0) | Linf(sol)=9.80e+01 Linf(worst)=n/a in=0 gramgap=2e-14 maxλ=-2.0e+02 δmin=-2.6e-07 t=16s
+beta= 6.0 k=4 | SDP: 1791x1791 PSD block, 495 vars, 3207681 eq | reduced block 1556 (zm=1, dropped=234) | Linf(sol)=7.99e+01 Linf(worst)=n/a in=0 gramgap=4e-14 maxλ=-2.4e+02 δmin=-2.5e-06 t=258s
