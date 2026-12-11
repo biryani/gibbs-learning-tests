@@ -83,6 +83,8 @@ the analogous quantity is the largest span of the Pauli strings in the truncated
 | `make_tables.py` | writes `RESULTS.md` from `results/*.json` |
 | `test_osm.py` | OSM gradient vs finite differences; check of the integration-by-parts identity against the exact score |
 | `test_osm2.py` | OSM error → 0 as d grows (n = 6) |
+| `test_osm_fast.py` | Pauli-structured OSM direction vs dense reference |
+| `TODO.md` | state of the exploration and remaining work |
 | `validate_ff.py`, `xcheck.py` | free-fermion correlators vs ED; FF evaluator vs the ED Pauli table |
 | `test_small.py`, `scan_null.py` | small SDP smoke test; spectrum of the stationarity Gram matrix |
 | `results/` | raw JSON and logs of every run |
@@ -94,34 +96,14 @@ Python 3.11, numpy 1.23, scipy 1.10. For runs that use the multiprocessing pool 
 
 ## Status
 
-The OSM sweeps were **stopped early on purpose**. The committed OSM results cover only:
+All computations were **stopped on 2026-12-10**. See [TODO.md](TODO.md) for exactly what was
+completed, the findings so far, and the remaining experiments, with the commands to run them.
 
-* clean model, β = 0.5, d = 1–3;
-* Adam vs Newton at β = 0.5, d = 1–2.
+The OSM headline at matched operator size k:
 
-Not yet run: the remaining temperatures, the disordered NNN chain under OSM, and Adam at d = 3.
-To finish them:
-
-```bash
-OMP_NUM_THREADS=1 python sweep_osm.py clean 3 0.5,1,2,3,4,6 results/n12_g1_osm.json
-OMP_NUM_THREADS=1 python sweep_osm.py dis 2 0.5,1,2,3,4,6 results/n12_disNNN_osm.json
-OMP_NUM_THREADS=1 python adam_osm.py 0.5,1,2,4 3 10000 0.03 results/n12_g1_adam.json
-python make_tables.py
-```
-
-### Findings so far (clean critical TFIM, n = 12, β = 0.5)
-
-| matched k | SDP worst-case L∞ | OSM L∞ |
-|---|---|---|
-| 2 | 1.0e-6 | 0.16 (d=1) |
-| 3 | < 1e-12 | 0.098 (d=2) |
-| 4 | < 1e-12 | 0.057 (d=3) |
-
-At the same operator size, the OSM error is dominated by the bias from truncating the Taylor
-series, and it shrinks only slowly with d.
-
-* Re-solving from the true parameters reaches the same minimum, so the gap is not a local-minimum
-  artefact.
-* Adam converges to the same minimiser as Newton, to about 1e-5.
-* On n = 6, OSM does converge to the truth as d grows: L∞ = 4e-7 at d = 14 (β = 0.5), but only
-  3e-2 at d = 14 (β = 1). This is consistent with the paper's d ∝ β.
+* The error is dominated by the bias from truncating the Taylor series, and it is many orders of
+  magnitude worse than the SDP's.
+  * Clean chain, β = 0.5: OSM gives 0.16 → 0.036 for k = 2 → 5, against 1e-6 → <1e-12 for the SDP.
+* For β ≥ 1, the OSM error does not improve with d up to d = 4. This is consistent with the
+  paper's d ∝ β.
+* Adam reaches the same minimiser as Newton or L-BFGS, but 10–16× slower.

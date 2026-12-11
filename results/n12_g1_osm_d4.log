@@ -9,3 +9,4 @@ clean beta= 1.0 d=4 k=5 W=9 Linf=6.072e-01 loss=-1.7858230494e+02 grad=7.6e-07 h
 clean beta= 2.0 d=1 k=2 W=3 Linf=1.624e+00 loss=-4.5085589995e+01 grad=1.2e-15 hmin=1.7e+00 it=2 newton t=0s
 clean beta= 2.0 d=2 k=3 W=5 Linf=1.739e+00 loss=-9.3183419653e+01 grad=7.6e-15 hmin=7.9e+00 it=8 newton t=9s
 clean beta= 2.0 d=3 k=4 W=7 Linf=1.857e+00 loss=-1.6352360043e+02 grad=1.3e-07 hmin=nan it=34 lbfgs t=5s
+STOPPED (by request)
