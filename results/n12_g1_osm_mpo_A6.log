@@ -1,0 +1,5 @@
+# tfim n=12 beta=0.5: Gibbs state + data source in 15s
+# warm start from results/n12_g1_osm_mpo_A.json (beta=0.5, d=5)
+beta=0.5 shots=inf seed=0 d=6 k=7 W=12 | Linf=4.801e-03 beta_hat=0.50097 loss=-5.9215282983e+01 grad=1.6e-07 it=17 ok | min eig(rho_W)=nan settings=0 bond=26 fd_err=3.2e-07 (|g|=4.8e-07) t=105s
+beta=0.5 shots=inf seed=0 d=7 k=8 W=12 | Linf=1.785e-03 beta_hat=0.50134 loss=-5.9593754642e+01 grad=1.5e-07 it=22 ABNORMAL:  | min eig(rho_W)=nan settings=0 bond=31 fd_err=2.3e-07 (|g|=4.1e-07) t=334s
+beta=0.5 shots=inf seed=0 d=8 k=9 W=12 | Linf=8.956e-04 beta_hat=0.50055 loss=-5.9674653468e+01 grad=1.2e-07 it=18 ok | min eig(rho_W)=nan settings=0 bond=30 fd_err=1.4e-07 (|g|=2.2e-07) t=259s

@@ -1,0 +1,14 @@
+{
+ "ref": "results/tn/disNNN_s7_n96_b1_chi64_dt0.05_o6.npz",
+ "var": [
+  "results/tn/disNNN_s7_n96_b1_chi64_dt0.1_o6.npz"
+ ],
+ "n": 96,
+ "results/tn/disNNN_s7_n96_b1_chi64_dt0.1_o6.npz": {
+  "sdp_G": 4.1039112941287925e-09,
+  "sdp_K": 4.0210148821717695e-09,
+  "eval_time": 24.487210750579834,
+  "osm_windows": 4.103911491074964e-09
+ },
+ "W": 9
+}

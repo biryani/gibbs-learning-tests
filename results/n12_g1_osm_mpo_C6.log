@@ -1,0 +1,16 @@
+# tfim n=12 beta=2.0: Gibbs state + data source in 23s
+# warm start from results/n12_g1_osm_mpo_C.json (beta=2, d=5)
+
+Intel oneMKL ERROR: Parameter 4 was incorrect on entry to DLASCL.
+
+Intel oneMKL ERROR: Parameter 4 was incorrect on entry to DLASCL.
+
+Intel oneMKL ERROR: Parameter 4 was incorrect on entry to DLASCL.
+
+Intel oneMKL ERROR: Parameter 4 was incorrect on entry to DLASCL.
+beta=2 shots=inf seed=0 d=6 k=7 W=12 | Linf=1.947e+00 beta_hat=0.81075 loss=-6.1160372755e+02 grad=8.3e-06 it=88 ABNORMAL:  | min eig(rho_W)=nan settings=0 bond=44 fd_err=2.8e-05 (|g|=2.6e-05) t=605s
+beta=2 shots=inf seed=0 d=7 k=8 W=12 | Linf=1.964e+00 beta_hat=0.87908 loss=-8.7956717609e+02 grad=5.8e-05 it=46 ABNORMAL:  | min eig(rho_W)=nan settings=0 bond=51 fd_err=2.6e-05 (|g|=1.2e-04) t=990s
+
+Intel oneMKL ERROR: Parameter 4 was incorrect on entry to DLASCL.
+
+Intel oneMKL ERROR: Parameter 4 was incorrect on entry to DLASCL.

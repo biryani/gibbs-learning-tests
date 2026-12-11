@@ -1,0 +1,3 @@
+# tfim n=12 beta=0.5: Gibbs state + data source in 14s
+# warm start from results/n12_g1_osm_d4.json (beta=0.5, d=4)
+beta=0.5 shots=inf seed=0 d=5 k=6 W=11 | Linf=6.628e-03 beta_hat=0.49844 loss=-5.7775980217e+01 grad=4.3e-05 it=26 ABNORMAL:  | min eig(rho_W)=5.2e-08 settings=7340031 bond=0 fd_relerr=1.1e-01 t=97s

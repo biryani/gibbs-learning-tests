@@ -1,0 +1,6 @@
+# tfim n=12 beta=3.0: Gibbs state + data source in 21s
+# warm start from results/n12_g1_osm_d4.json (beta=3, d=4)
+beta=3 shots=inf seed=0 d=5 k=6 W=11 | Linf=2.962e+00 beta_hat=0.82988 loss=-4.4624100571e+02 grad=2.3e-06 it=52 ok | min eig(rho_W)=nan settings=0 bond=32 fd_err=2.1e-06 (|g|=6.8e-06) t=197s
+beta=3 shots=inf seed=0 d=6 k=7 W=12 | Linf=2.977e+00 beta_hat=0.90169 loss=-6.5849760243e+02 grad=3.1e-05 it=60 ok | min eig(rho_W)=nan settings=0 bond=44 fd_err=6.3e-06 (|g|=9.3e-05) t=583s
+
+Intel oneMKL ERROR: Parameter 4 was incorrect on entry to DLASCL.

@@ -1,0 +1,21 @@
+{
+ "ref": "results/tn/disNNN_s7_n48_b1_chi64_dt0.05_o6.npz",
+ "var": [
+  "results/tn/disNNN_s7_n48_b1_chi128_dt0.05_o6.npz",
+  "results/tn/disNNN_s7_n48_b1_chi64_dt0.025_o6.npz"
+ ],
+ "n": 48,
+ "results/tn/disNNN_s7_n48_b1_chi128_dt0.05_o6.npz": {
+  "sdp_G": 3.1323207006589577e-13,
+  "sdp_K": 5.110304579555892e-13,
+  "eval_time": 35.87192177772522,
+  "osm_windows": 8.205322627158457e-13
+ },
+ "results/tn/disNNN_s7_n48_b1_chi64_dt0.025_o6.npz": {
+  "sdp_G": 5.399022895424821e-11,
+  "sdp_K": 4.9936721424614916e-11,
+  "eval_time": 17.142495155334473,
+  "osm_windows": 5.3990444788822913e-11
+ },
+ "W": 13
+}

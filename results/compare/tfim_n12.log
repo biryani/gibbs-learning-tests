@@ -1,0 +1,823 @@
+osm d=1 beta=0.5 N=100 seed=0 | Linf=3.35e-01 strings=495 ok t=2s
+osm d=1 beta=0.5 N=100 seed=1 | Linf=3.15e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=100 seed=2 | Linf=4.41e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=1000 seed=0 | Linf=2.01e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=1000 seed=1 | Linf=2.04e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=1000 seed=2 | Linf=2.56e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=10000 seed=0 | Linf=1.62e-01 strings=495 ABNORMAL:  t=0s
+osm d=1 beta=0.5 N=10000 seed=1 | Linf=1.69e-01 strings=495 ABNORMAL:  t=0s
+osm d=1 beta=0.5 N=10000 seed=2 | Linf=1.80e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=100000 seed=0 | Linf=1.57e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=100000 seed=1 | Linf=1.58e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=100000 seed=2 | Linf=1.64e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=1000000 seed=0 | Linf=1.57e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=1000000 seed=1 | Linf=1.55e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=1000000 seed=2 | Linf=1.59e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=10000000 seed=0 | Linf=1.56e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=10000000 seed=1 | Linf=1.56e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=10000000 seed=2 | Linf=1.57e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=100000000 seed=0 | Linf=1.56e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=100000000 seed=1 | Linf=1.56e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=100000000 seed=2 | Linf=1.57e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=1000000000 seed=0 | Linf=1.56e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=1000000000 seed=1 | Linf=1.56e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=1000000000 seed=2 | Linf=1.56e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=10000000000 seed=0 | Linf=1.56e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=10000000000 seed=1 | Linf=1.56e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=10000000000 seed=2 | Linf=1.56e-01 strings=495 ok t=0s
+osm d=1 beta=0.5 N=inf seed=0 | Linf=1.56e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=100 seed=0 | Linf=8.04e-01 strings=495 ok t=2s
+osm d=1 beta=1 N=100 seed=1 | Linf=7.84e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=100 seed=2 | Linf=9.22e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=1000 seed=0 | Linf=6.80e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=1000 seed=1 | Linf=6.67e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=1000 seed=2 | Linf=7.17e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=10000 seed=0 | Linf=6.13e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=10000 seed=1 | Linf=6.16e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=10000 seed=2 | Linf=6.27e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=100000 seed=0 | Linf=6.03e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=100000 seed=1 | Linf=6.02e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=100000 seed=2 | Linf=6.08e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=1000000 seed=0 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=1000000 seed=1 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=1000000 seed=2 | Linf=6.03e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=10000000 seed=0 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=10000000 seed=1 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=10000000 seed=2 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=100000000 seed=0 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=100000000 seed=1 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=100000000 seed=2 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=1000000000 seed=0 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=1000000000 seed=1 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=1000000000 seed=2 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=10000000000 seed=0 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=10000000000 seed=1 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=10000000000 seed=2 | Linf=6.01e-01 strings=495 ok t=0s
+osm d=1 beta=1 N=inf seed=0 | Linf=6.01e-01 strings=495 ABNORMAL:  t=0s
+osm d=1 beta=2 N=100 seed=0 | Linf=1.81e+00 strings=495 ok t=2s
+osm d=1 beta=2 N=100 seed=1 | Linf=1.80e+00 strings=495 ABNORMAL:  t=0s
+osm d=1 beta=2 N=100 seed=2 | Linf=1.94e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=1000 seed=0 | Linf=1.73e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=1000 seed=1 | Linf=1.69e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=1000 seed=2 | Linf=1.76e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=10000 seed=0 | Linf=1.67e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=10000 seed=1 | Linf=1.64e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=10000 seed=2 | Linf=1.66e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=100000 seed=0 | Linf=1.64e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=100000 seed=1 | Linf=1.63e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=100000 seed=2 | Linf=1.64e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=1000000 seed=0 | Linf=1.63e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=1000000 seed=1 | Linf=1.63e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=1000000 seed=2 | Linf=1.63e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=10000000 seed=0 | Linf=1.63e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=10000000 seed=1 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=10000000 seed=2 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=100000000 seed=0 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=100000000 seed=1 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=100000000 seed=2 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=1000000000 seed=0 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=1000000000 seed=1 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=1000000000 seed=2 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=10000000000 seed=0 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=10000000000 seed=1 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=10000000000 seed=2 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=2 N=inf seed=0 | Linf=1.62e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=100 seed=0 | Linf=3.81e+00 strings=495 ok t=2s
+osm d=1 beta=4 N=100 seed=1 | Linf=3.81e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=100 seed=2 | Linf=3.94e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=1000 seed=0 | Linf=3.73e+00 strings=495 ABNORMAL:  t=0s
+osm d=1 beta=4 N=1000 seed=1 | Linf=3.71e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=1000 seed=2 | Linf=3.77e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=10000 seed=0 | Linf=3.67e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=10000 seed=1 | Linf=3.66e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=10000 seed=2 | Linf=3.66e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=100000 seed=0 | Linf=3.64e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=100000 seed=1 | Linf=3.64e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=100000 seed=2 | Linf=3.64e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=1000000 seed=0 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=1000000 seed=1 | Linf=3.64e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=1000000 seed=2 | Linf=3.64e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=10000000 seed=0 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=10000000 seed=1 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=10000000 seed=2 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=100000000 seed=0 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=100000000 seed=1 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=100000000 seed=2 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=1000000000 seed=0 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=1000000000 seed=1 | Linf=3.63e+00 strings=495 ABNORMAL:  t=0s
+osm d=1 beta=4 N=1000000000 seed=2 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=10000000000 seed=0 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=10000000000 seed=1 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=10000000000 seed=2 | Linf=3.63e+00 strings=495 ok t=0s
+osm d=1 beta=4 N=inf seed=0 | Linf=3.63e+00 strings=495 ABNORMAL:  t=0s
+sdp k=1 beta=0.5 N=100 seed=0 | Linf=4.26e+00 strings=3330 optimal t=0s
+sdp k=1 beta=0.5 N=100 seed=1 | Linf=5.00e-01 strings=3330 optimal t=0s
+sdp k=1 beta=0.5 N=100 seed=2 | Linf=3.54e+00 strings=3330 optimal t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=1000 seed=0 | Linf=5.51e-01 strings=3330 optimal_inaccurate t=0s
+sdp k=1 beta=0.5 N=1000 seed=1 | Linf=5.79e-01 strings=3330 optimal t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=1000 seed=2 | Linf=5.39e-01 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=10000 seed=0 | Linf=5.56e-01 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=10000 seed=1 | Linf=1.72e+00 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=10000 seed=2 | Linf=9.27e-01 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=100000 seed=0 | Linf=6.31e-01 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=100000 seed=1 | Linf=2.28e+00 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=100000 seed=2 | Linf=9.45e-01 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=1000000 seed=0 | Linf=7.12e-01 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=1000000 seed=1 | Linf=2.29e+00 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=1000000 seed=2 | Linf=9.59e-01 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=10000000 seed=0 | Linf=1.18e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=10000000 seed=1 | Linf=2.34e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=10000000 seed=2 | Linf=9.97e-01 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=100000000 seed=0 | Linf=1.97e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=100000000 seed=1 | Linf=2.33e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=100000000 seed=2 | Linf=5.25e-01 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=1000000000 seed=0 | Linf=1.25e+00 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=1000000000 seed=1 | Linf=1.12e+00 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=1000000000 seed=2 | Linf=4.44e-01 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=10000000000 seed=0 | Linf=1.65e-01 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=10000000000 seed=1 | Linf=1.22e-01 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=10000000000 seed=2 | Linf=2.47e-01 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=0.5 N=inf seed=0 | Linf=2.55e-02 strings=3330 optimal_inaccurate t=0s
+sdp k=1 beta=1 N=100 seed=0 | Linf=1.30e+00 strings=3330 optimal t=0s
+sdp k=1 beta=1 N=100 seed=1 | Linf=1.02e+00 strings=3330 optimal t=0s
+sdp k=1 beta=1 N=100 seed=2 | Linf=1.00e+00 strings=3330 optimal t=0s
+sdp k=1 beta=1 N=1000 seed=0 | Linf=1.15e+00 strings=3330 optimal t=0s
+sdp k=1 beta=1 N=1000 seed=1 | Linf=3.71e+00 strings=3330 optimal t=0s
+sdp k=1 beta=1 N=1000 seed=2 | Linf=1.03e+00 strings=3330 optimal t=0s
+sdp k=1 beta=1 N=10000 seed=0 | Linf=1.81e+00 strings=3330 optimal t=0s
+sdp k=1 beta=1 N=10000 seed=1 | Linf=1.34e+00 strings=3330 optimal t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=10000 seed=2 | Linf=1.10e+00 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=100000 seed=0 | Linf=1.67e+00 strings=3330 optimal_inaccurate t=0s
+sdp k=1 beta=1 N=100000 seed=1 | Linf=3.64e+00 strings=3330 optimal t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=100000 seed=2 | Linf=2.32e+00 strings=3330 optimal_inaccurate t=0s
+sdp k=1 beta=1 N=1000000 seed=0 | Linf=1.45e+00 strings=3330 optimal t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=1000000 seed=1 | Linf=4.19e+00 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=1000000 seed=2 | Linf=2.42e+00 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=10000000 seed=0 | Linf=1.24e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=10000000 seed=1 | Linf=2.89e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=10000000 seed=2 | Linf=4.57e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=100000000 seed=0 | Linf=4.52e-01 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=100000000 seed=1 | Linf=3.07e-01 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=100000000 seed=2 | Linf=8.38e-01 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=1000000000 seed=0 | Linf=2.55e-01 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=1000000000 seed=1 | Linf=2.39e-01 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=1000000000 seed=2 | Linf=3.10e-01 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=10000000000 seed=0 | Linf=2.12e-01 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=10000000000 seed=1 | Linf=2.11e-01 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=10000000000 seed=2 | Linf=2.25e-01 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=1 N=inf seed=0 | Linf=1.96e-01 strings=3330 optimal_inaccurate t=0s
+sdp k=1 beta=2 N=100 seed=0 | Linf=2.00e+00 strings=3330 optimal t=0s
+ARPACK error -1: No convergence (541 iterations, 0/1 eigenvectors converged)
+sdp k=1 beta=2 N=100 seed=1 | Linf=2.00e+00 strings=3330 optimal t=0s
+sdp k=1 beta=2 N=100 seed=2 | Linf=2.00e+00 strings=3330 optimal t=0s
+sdp k=1 beta=2 N=1000 seed=0 | Linf=2.05e+00 strings=3330 optimal t=0s
+sdp k=1 beta=2 N=1000 seed=1 | Linf=2.44e+00 strings=3330 optimal t=0s
+sdp k=1 beta=2 N=1000 seed=2 | Linf=2.00e+00 strings=3330 optimal t=0s
+sdp k=1 beta=2 N=10000 seed=0 | Linf=2.69e+00 strings=3330 optimal t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=10000 seed=1 | Linf=2.12e+00 strings=3330 optimal_inaccurate t=0s
+sdp k=1 beta=2 N=10000 seed=2 | Linf=2.02e+00 strings=3330 optimal t=0s
+sdp k=1 beta=2 N=100000 seed=0 | Linf=3.24e+00 strings=3330 optimal t=0s
+sdp k=1 beta=2 N=100000 seed=1 | Linf=2.18e+00 strings=3330 optimal t=0s
+sdp k=1 beta=2 N=100000 seed=2 | Linf=2.02e+00 strings=3330 optimal t=0s
+sdp k=1 beta=2 N=1000000 seed=0 | Linf=2.49e+00 strings=3330 optimal t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=1000000 seed=1 | Linf=5.22e+00 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=1000000 seed=2 | Linf=1.28e+01 strings=3330 optimal_inaccurate t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=10000000 seed=0 | Linf=3.59e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=10000000 seed=1 | Linf=1.36e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=10000000 seed=2 | Linf=9.80e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=100000000 seed=0 | Linf=1.80e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=100000000 seed=1 | Linf=1.35e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=100000000 seed=2 | Linf=2.44e+00 strings=3330 optimal_inaccurate t=1s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=1000000000 seed=0 | Linf=1.27e+00 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=1000000000 seed=1 | Linf=1.25e+00 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=1000000000 seed=2 | Linf=1.35e+00 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=10000000000 seed=0 | Linf=1.18e+00 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=10000000000 seed=1 | Linf=1.19e+00 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=10000000000 seed=2 | Linf=1.20e+00 strings=3330 optimal_inaccurate t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=2 N=inf seed=0 | Linf=1.15e+00 strings=3330 optimal_inaccurate t=0s
+sdp k=1 beta=4 N=100 seed=0 | Linf=4.00e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=100 seed=1 | Linf=4.00e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=100 seed=2 | Linf=4.00e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=1000 seed=0 | Linf=4.11e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=1000 seed=1 | Linf=4.00e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=1000 seed=2 | Linf=4.00e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=10000 seed=0 | Linf=4.91e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=10000 seed=1 | Linf=4.25e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=10000 seed=2 | Linf=4.04e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=100000 seed=0 | Linf=4.70e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=100000 seed=1 | Linf=4.19e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=100000 seed=2 | Linf=4.02e+00 strings=3330 optimal t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=4 N=1000000 seed=0 | Linf=8.13e+00 strings=3330 optimal_inaccurate t=0s
+sdp k=1 beta=4 N=1000000 seed=1 | Linf=3.94e+00 strings=3330 optimal t=0s
+sdp k=1 beta=4 N=1000000 seed=2 | Linf=4.01e+00 strings=3330 optimal t=0s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=1 beta=4 N=10000000 seed=0 | Linf=2.14e+02 strings=3330 optimal_inaccurate t=1s
+sdp k=1 beta=4 N=10000000 seed=1 | Linf=nan strings=3330 optimal t=1s
+sdp k=1 beta=4 N=10000000 seed=2 | Linf=nan strings=3330 optimal t=1s
+sdp k=1 beta=4 N=100000000 seed=0 | Linf=nan strings=3330 optimal t=1s
+sdp k=1 beta=4 N=100000000 seed=1 | Linf=nan strings=3330 optimal t=1s
+sdp k=1 beta=4 N=100000000 seed=2 | Linf=nan strings=3330 optimal t=1s
+sdp k=1 beta=4 N=1000000000 seed=0 | Linf=nan strings=3330 optimal t=2s
+sdp k=1 beta=4 N=1000000000 seed=1 | Linf=nan strings=3330 optimal t=2s
+sdp k=1 beta=4 N=1000000000 seed=2 | Linf=nan strings=3330 optimal t=2s
+sdp k=1 beta=4 N=10000000000 seed=0 | Linf=nan strings=3330 optimal t=2s
+sdp k=1 beta=4 N=10000000000 seed=1 | Linf=nan strings=3330 optimal t=2s
+sdp k=1 beta=4 N=10000000000 seed=2 | Linf=nan strings=3330 optimal t=2s
+sdp k=1 beta=4 N=inf seed=0 | Linf=nan strings=3330 optimal t=0s
+osm d=2 beta=0.5 N=100 seed=0 | Linf=3.91e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=100 seed=1 | Linf=3.78e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=100 seed=2 | Linf=4.42e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=1000 seed=0 | Linf=2.53e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=1000 seed=1 | Linf=2.42e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=1000 seed=2 | Linf=2.83e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=10000 seed=0 | Linf=1.43e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=10000 seed=1 | Linf=1.44e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=10000 seed=2 | Linf=1.70e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=100000 seed=0 | Linf=1.06e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=100000 seed=1 | Linf=1.07e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=100000 seed=2 | Linf=1.19e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=1000000 seed=0 | Linf=9.90e-02 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=1000000 seed=1 | Linf=9.98e-02 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=1000000 seed=2 | Linf=1.04e-01 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=10000000 seed=0 | Linf=9.78e-02 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=10000000 seed=1 | Linf=9.84e-02 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=10000000 seed=2 | Linf=9.99e-02 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=100000000 seed=0 | Linf=9.78e-02 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=100000000 seed=1 | Linf=9.80e-02 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=100000000 seed=2 | Linf=9.85e-02 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=1000000000 seed=0 | Linf=9.78e-02 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=1000000000 seed=1 | Linf=9.79e-02 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=1000000000 seed=2 | Linf=9.80e-02 strings=6399 ok t=0s
+osm d=2 beta=0.5 N=10000000000 seed=0 | Linf=9.78e-02 strings=6399 ok t=1s
+osm d=2 beta=0.5 N=10000000000 seed=1 | Linf=9.78e-02 strings=6399 ok t=1s
+osm d=2 beta=0.5 N=10000000000 seed=2 | Linf=9.79e-02 strings=6399 ok t=1s
+osm d=2 beta=0.5 N=inf seed=0 | Linf=9.78e-02 strings=6399 ok t=0s
+osm d=2 beta=1 N=100 seed=0 | Linf=8.51e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=100 seed=1 | Linf=8.26e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=100 seed=2 | Linf=8.89e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=1000 seed=0 | Linf=7.10e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=1000 seed=1 | Linf=7.04e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=1000 seed=2 | Linf=7.46e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=10000 seed=0 | Linf=6.62e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=10000 seed=1 | Linf=6.68e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=10000 seed=2 | Linf=6.87e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=100000 seed=0 | Linf=6.72e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=100000 seed=1 | Linf=6.74e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=100000 seed=2 | Linf=6.80e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=1000000 seed=0 | Linf=6.74e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=1000000 seed=1 | Linf=6.75e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=1000000 seed=2 | Linf=6.76e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=10000000 seed=0 | Linf=6.74e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=10000000 seed=1 | Linf=6.74e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=10000000 seed=2 | Linf=6.75e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=100000000 seed=0 | Linf=6.74e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=100000000 seed=1 | Linf=6.74e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=100000000 seed=2 | Linf=6.74e-01 strings=6399 ABNORMAL:  t=1s
+osm d=2 beta=1 N=1000000000 seed=0 | Linf=6.74e-01 strings=6399 ok t=0s
+osm d=2 beta=1 N=1000000000 seed=1 | Linf=6.74e-01 strings=6399 ok t=1s
+osm d=2 beta=1 N=1000000000 seed=2 | Linf=6.74e-01 strings=6399 ok t=1s
+osm d=2 beta=1 N=10000000000 seed=0 | Linf=6.74e-01 strings=6399 ok t=1s
+osm d=2 beta=1 N=10000000000 seed=1 | Linf=6.74e-01 strings=6399 ok t=1s
+osm d=2 beta=1 N=10000000000 seed=2 | Linf=6.74e-01 strings=6399 ok t=1s
+osm d=2 beta=1 N=inf seed=0 | Linf=6.74e-01 strings=6399 ok t=0s
+osm d=2 beta=2 N=100 seed=0 | Linf=1.85e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=100 seed=1 | Linf=1.82e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=100 seed=2 | Linf=1.87e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=1000 seed=0 | Linf=1.76e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=1000 seed=1 | Linf=1.74e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=1000 seed=2 | Linf=1.76e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=10000 seed=0 | Linf=1.73e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=10000 seed=1 | Linf=1.72e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=10000 seed=2 | Linf=1.72e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=100000 seed=0 | Linf=1.73e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=100000 seed=1 | Linf=1.73e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=100000 seed=2 | Linf=1.73e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=1000000 seed=0 | Linf=1.74e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=1000000 seed=1 | Linf=1.74e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=1000000 seed=2 | Linf=1.74e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=10000000 seed=0 | Linf=1.74e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=10000000 seed=1 | Linf=1.74e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=10000000 seed=2 | Linf=1.74e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=100000000 seed=0 | Linf=1.74e+00 strings=6399 ok t=1s
+osm d=2 beta=2 N=100000000 seed=1 | Linf=1.74e+00 strings=6399 ok t=1s
+osm d=2 beta=2 N=100000000 seed=2 | Linf=1.74e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=1000000000 seed=0 | Linf=1.74e+00 strings=6399 ok t=1s
+osm d=2 beta=2 N=1000000000 seed=1 | Linf=1.74e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=1000000000 seed=2 | Linf=1.74e+00 strings=6399 ok t=0s
+osm d=2 beta=2 N=10000000000 seed=0 | Linf=1.74e+00 strings=6399 ok t=1s
+osm d=2 beta=2 N=10000000000 seed=1 | Linf=1.74e+00 strings=6399 ok t=1s
+osm d=2 beta=2 N=10000000000 seed=2 | Linf=1.74e+00 strings=6399 ok t=1s
+osm d=2 beta=2 N=inf seed=0 | Linf=1.74e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=100 seed=0 | Linf=3.85e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=100 seed=1 | Linf=3.82e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=100 seed=2 | Linf=3.86e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=1000 seed=0 | Linf=3.79e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=1000 seed=1 | Linf=3.77e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=1000 seed=2 | Linf=3.78e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=10000 seed=0 | Linf=3.76e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=10000 seed=1 | Linf=3.75e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=10000 seed=2 | Linf=3.76e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=100000 seed=0 | Linf=3.74e+00 strings=6399 ABNORMAL:  t=0s
+osm d=2 beta=4 N=100000 seed=1 | Linf=3.74e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=100000 seed=2 | Linf=3.74e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=1000000 seed=0 | Linf=3.74e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=1000000 seed=1 | Linf=3.73e+00 strings=6399 ABNORMAL:  t=0s
+osm d=2 beta=4 N=1000000 seed=2 | Linf=3.73e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=10000000 seed=0 | Linf=3.73e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=10000000 seed=1 | Linf=3.73e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=10000000 seed=2 | Linf=3.73e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=100000000 seed=0 | Linf=3.73e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=100000000 seed=1 | Linf=3.73e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=100000000 seed=2 | Linf=3.73e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=1000000000 seed=0 | Linf=3.73e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=1000000000 seed=1 | Linf=3.73e+00 strings=6399 ok t=0s
+osm d=2 beta=4 N=1000000000 seed=2 | Linf=3.73e+00 strings=6399 ok t=1s
+osm d=2 beta=4 N=10000000000 seed=0 | Linf=3.73e+00 strings=6399 ok t=1s
+osm d=2 beta=4 N=10000000000 seed=1 | Linf=3.73e+00 strings=6399 ok t=1s
+osm d=2 beta=4 N=10000000000 seed=2 | Linf=3.73e+00 strings=6399 ok t=1s
+osm d=2 beta=4 N=inf seed=0 | Linf=3.73e+00 strings=6399 ABNORMAL:  t=0s
+sdp k=2 beta=0.5 N=100 seed=0 | Linf=5.00e-01 strings=28359 optimal t=1s
+sdp k=2 beta=0.5 N=100 seed=1 | Linf=5.00e-01 strings=28359 optimal t=1s
+sdp k=2 beta=0.5 N=100 seed=2 | Linf=5.00e-01 strings=28359 optimal t=1s
+sdp k=2 beta=0.5 N=1000 seed=0 | Linf=5.00e-01 strings=28359 optimal t=2s
+sdp k=2 beta=0.5 N=1000 seed=1 | Linf=3.08e+00 strings=28359 optimal t=2s
+sdp k=2 beta=0.5 N=1000 seed=2 | Linf=5.06e-01 strings=28359 optimal t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=10000 seed=0 | Linf=2.30e-01 strings=28359 optimal_inaccurate t=3s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=10000 seed=1 | Linf=3.55e-01 strings=28359 optimal_inaccurate t=2s
+sdp k=2 beta=0.5 N=10000 seed=2 | Linf=4.96e-01 strings=28359 optimal t=3s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=100000 seed=0 | Linf=3.67e-02 strings=28359 optimal_inaccurate t=4s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=100000 seed=1 | Linf=3.36e-02 strings=28359 optimal_inaccurate t=4s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=100000 seed=2 | Linf=4.79e-02 strings=28359 optimal_inaccurate t=4s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=1000000 seed=0 | Linf=7.42e-03 strings=28359 optimal_inaccurate t=6s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=1000000 seed=1 | Linf=8.47e-03 strings=28359 optimal_inaccurate t=6s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=1000000 seed=2 | Linf=7.04e-03 strings=28359 optimal_inaccurate t=6s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=10000000 seed=0 | Linf=1.82e-03 strings=28359 optimal_inaccurate t=11s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=10000000 seed=1 | Linf=2.14e-03 strings=28359 optimal_inaccurate t=10s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=10000000 seed=2 | Linf=2.12e-03 strings=28359 optimal_inaccurate t=10s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=100000000 seed=0 | Linf=5.81e-04 strings=28359 optimal_inaccurate t=17s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=100000000 seed=1 | Linf=6.68e-04 strings=28359 optimal_inaccurate t=17s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=0.5 N=100000000 seed=2 | Linf=6.60e-04 strings=28359 optimal_inaccurate t=17s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+ARPACK error -1: No convergence (2701 iterations, 0/1 eigenvectors converged)
+sdp k=2 beta=0.5 N=1000000000 seed=0 | Linf=2.26e-04 strings=28359 optimal_inaccurate t=28s
+sdp k=2 beta=0.5 N=1000000000 seed=1 | Linf=1.94e-04 strings=28359 optimal t=27s
+sdp k=2 beta=0.5 N=1000000000 seed=2 | Linf=2.08e-04 strings=28359 optimal t=27s
+sdp k=2 beta=0.5 N=10000000000 seed=0 | Linf=8.10e-05 strings=28359 optimal t=43s
+ARPACK error -1: No convergence (2701 iterations, 0/1 eigenvectors converged)
+sdp k=2 beta=0.5 N=10000000000 seed=1 | Linf=6.96e-05 strings=28359 optimal t=42s
+ARPACK error -1: No convergence (2701 iterations, 0/1 eigenvectors converged)
+sdp k=2 beta=0.5 N=10000000000 seed=2 | Linf=6.55e-05 strings=28359 optimal t=41s
+ARPACK error -1: No convergence (2681 iterations, 0/1 eigenvectors converged)
+sdp k=2 beta=0.5 N=inf seed=0 | Linf=7.99e-08 strings=28359 optimal t=2s
+ARPACK error -1: No convergence (1781 iterations, 0/1 eigenvectors converged)
+sdp k=2 beta=1 N=100 seed=0 | Linf=1.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=1 N=100 seed=1 | Linf=1.00e+00 strings=28359 optimal t=1s
+sdp k=2 beta=1 N=100 seed=2 | Linf=1.00e+00 strings=28359 optimal t=1s
+sdp k=2 beta=1 N=1000 seed=0 | Linf=1.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=1 N=1000 seed=1 | Linf=1.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=1 N=1000 seed=2 | Linf=1.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=1 N=10000 seed=0 | Linf=3.22e+00 strings=28359 optimal t=2s
+sdp k=2 beta=1 N=10000 seed=1 | Linf=4.67e+00 strings=28359 optimal t=2s
+sdp k=2 beta=1 N=10000 seed=2 | Linf=4.63e+00 strings=28359 optimal t=2s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=100000 seed=0 | Linf=1.30e-01 strings=28359 optimal_inaccurate t=4s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=100000 seed=1 | Linf=1.12e-01 strings=28359 optimal_inaccurate t=4s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=100000 seed=2 | Linf=1.28e-01 strings=28359 optimal_inaccurate t=4s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=1000000 seed=0 | Linf=3.77e-02 strings=28359 optimal_inaccurate t=6s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=1000000 seed=1 | Linf=3.39e-02 strings=28359 optimal_inaccurate t=6s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=1000000 seed=2 | Linf=4.50e-02 strings=28359 optimal_inaccurate t=6s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=10000000 seed=0 | Linf=1.12e-02 strings=28359 optimal_inaccurate t=10s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=10000000 seed=1 | Linf=9.21e-03 strings=28359 optimal_inaccurate t=10s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=10000000 seed=2 | Linf=1.36e-02 strings=28359 optimal_inaccurate t=10s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=100000000 seed=0 | Linf=4.24e-03 strings=28359 optimal_inaccurate t=17s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=100000000 seed=1 | Linf=2.91e-03 strings=28359 optimal_inaccurate t=17s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=100000000 seed=2 | Linf=4.30e-03 strings=28359 optimal_inaccurate t=17s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=1000000000 seed=0 | Linf=1.29e-03 strings=28359 optimal_inaccurate t=27s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=1000000000 seed=1 | Linf=9.86e-04 strings=28359 optimal_inaccurate t=26s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=1 N=1000000000 seed=2 | Linf=1.10e-03 strings=28359 optimal_inaccurate t=26s
+sdp k=2 beta=1 N=10000000000 seed=0 | Linf=4.52e-04 strings=28359 optimal t=41s
+sdp k=2 beta=1 N=10000000000 seed=1 | Linf=1.91e-04 strings=28359 optimal t=41s
+sdp k=2 beta=1 N=10000000000 seed=2 | Linf=3.72e-04 strings=28359 optimal t=40s
+sdp k=2 beta=1 N=inf seed=0 | Linf=1.10e-05 strings=28359 optimal t=1s
+sdp k=2 beta=2 N=100 seed=0 | Linf=2.00e+00 strings=28359 optimal t=1s
+sdp k=2 beta=2 N=100 seed=1 | Linf=2.00e+00 strings=28359 optimal t=1s
+sdp k=2 beta=2 N=100 seed=2 | Linf=2.00e+00 strings=28359 optimal t=1s
+sdp k=2 beta=2 N=1000 seed=0 | Linf=2.00e+00 strings=28359 optimal t=1s
+sdp k=2 beta=2 N=1000 seed=1 | Linf=2.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=2 N=1000 seed=2 | Linf=2.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=2 N=10000 seed=0 | Linf=2.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=2 N=10000 seed=1 | Linf=5.28e+00 strings=28359 optimal t=2s
+sdp k=2 beta=2 N=10000 seed=2 | Linf=2.02e+00 strings=28359 optimal t=2s
+sdp k=2 beta=2 N=100000 seed=0 | Linf=2.31e+00 strings=28359 optimal t=4s
+sdp k=2 beta=2 N=100000 seed=1 | Linf=5.02e+00 strings=28359 optimal t=4s
+sdp k=2 beta=2 N=100000 seed=2 | Linf=5.85e+00 strings=28359 optimal t=4s
+sdp k=2 beta=2 N=1000000 seed=0 | Linf=1.80e+00 strings=28359 optimal t=6s
+sdp k=2 beta=2 N=1000000 seed=1 | Linf=1.97e+00 strings=28359 optimal t=6s
+sdp k=2 beta=2 N=1000000 seed=2 | Linf=1.91e+00 strings=28359 optimal t=6s
+sdp k=2 beta=2 N=10000000 seed=0 | Linf=1.65e+00 strings=28359 optimal t=11s
+sdp k=2 beta=2 N=10000000 seed=1 | Linf=1.66e+00 strings=28359 optimal t=11s
+sdp k=2 beta=2 N=10000000 seed=2 | Linf=1.62e+00 strings=28359 optimal t=10s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=2 N=100000000 seed=0 | Linf=7.58e-02 strings=28359 optimal_inaccurate t=17s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=2 N=100000000 seed=1 | Linf=5.58e-02 strings=28359 optimal_inaccurate t=17s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=2 N=100000000 seed=2 | Linf=9.80e-02 strings=28359 optimal_inaccurate t=17s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=2 N=1000000000 seed=0 | Linf=2.60e-02 strings=28359 optimal_inaccurate t=27s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=2 N=1000000000 seed=1 | Linf=2.18e-02 strings=28359 optimal_inaccurate t=27s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=2 N=1000000000 seed=2 | Linf=3.87e-02 strings=28359 optimal_inaccurate t=27s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=2 N=10000000000 seed=0 | Linf=6.41e-03 strings=28359 optimal_inaccurate t=42s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=2 N=10000000000 seed=1 | Linf=8.06e-03 strings=28359 optimal_inaccurate t=41s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=2 N=10000000000 seed=2 | Linf=1.06e-02 strings=28359 optimal_inaccurate t=41s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=2 N=inf seed=0 | Linf=4.12e-04 strings=28359 optimal_inaccurate t=1s
+sdp k=2 beta=4 N=100 seed=0 | Linf=4.00e+00 strings=28359 optimal t=1s
+sdp k=2 beta=4 N=100 seed=1 | Linf=4.00e+00 strings=28359 optimal t=1s
+sdp k=2 beta=4 N=100 seed=2 | Linf=4.00e+00 strings=28359 optimal t=1s
+sdp k=2 beta=4 N=1000 seed=0 | Linf=4.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=4 N=1000 seed=1 | Linf=4.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=4 N=1000 seed=2 | Linf=4.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=4 N=10000 seed=0 | Linf=4.00e+00 strings=28359 optimal t=3s
+sdp k=2 beta=4 N=10000 seed=1 | Linf=4.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=4 N=10000 seed=2 | Linf=4.00e+00 strings=28359 optimal t=2s
+sdp k=2 beta=4 N=100000 seed=0 | Linf=4.00e+00 strings=28359 optimal t=4s
+sdp k=2 beta=4 N=100000 seed=1 | Linf=4.11e+00 strings=28359 optimal t=4s
+sdp k=2 beta=4 N=100000 seed=2 | Linf=4.13e+00 strings=28359 optimal t=4s
+sdp k=2 beta=4 N=1000000 seed=0 | Linf=1.89e+00 strings=28359 optimal t=6s
+sdp k=2 beta=4 N=1000000 seed=1 | Linf=4.50e+00 strings=28359 optimal t=6s
+sdp k=2 beta=4 N=1000000 seed=2 | Linf=7.10e+00 strings=28359 optimal t=6s
+sdp k=2 beta=4 N=10000000 seed=0 | Linf=4.18e-01 strings=28359 optimal t=10s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=4 N=10000000 seed=1 | Linf=5.52e-01 strings=28359 optimal_inaccurate t=10s
+sdp k=2 beta=4 N=10000000 seed=2 | Linf=8.86e-01 strings=28359 optimal t=10s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=4 N=100000000 seed=0 | Linf=1.54e-01 strings=28359 optimal_inaccurate t=17s
+sdp k=2 beta=4 N=100000000 seed=1 | Linf=4.63e-01 strings=28359 optimal t=17s
+sdp k=2 beta=4 N=100000000 seed=2 | Linf=3.72e-01 strings=28359 optimal t=17s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=4 N=1000000000 seed=0 | Linf=3.18e-01 strings=28359 optimal_inaccurate t=27s
+sdp k=2 beta=4 N=1000000000 seed=1 | Linf=5.99e-01 strings=28359 optimal t=27s
+sdp k=2 beta=4 N=1000000000 seed=2 | Linf=3.00e-01 strings=28359 optimal t=27s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=4 N=10000000000 seed=0 | Linf=5.71e-01 strings=28359 optimal_inaccurate t=43s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=4 N=10000000000 seed=1 | Linf=1.03e+00 strings=28359 optimal_inaccurate t=42s
+sdp k=2 beta=4 N=10000000000 seed=2 | Linf=7.71e-01 strings=28359 optimal t=42s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=2 beta=4 N=inf seed=0 | Linf=1.79e-03 strings=28359 optimal_inaccurate t=1s
+osm d=3 beta=0.5 N=100 seed=0 | Linf=4.68e-01 strings=77823 ok t=1s
+osm d=3 beta=0.5 N=100 seed=1 | Linf=4.64e-01 strings=77823 ok t=1s
+osm d=3 beta=0.5 N=100 seed=2 | Linf=4.83e-01 strings=77823 ABNORMAL:  t=3s
+osm d=3 beta=0.5 N=1000 seed=0 | Linf=3.87e-01 strings=77823 ok t=2s
+osm d=3 beta=0.5 N=1000 seed=1 | Linf=3.81e-01 strings=77823 ok t=1s
+osm d=3 beta=0.5 N=1000 seed=2 | Linf=4.01e-01 strings=77823 ok t=2s
+osm d=3 beta=0.5 N=10000 seed=0 | Linf=2.47e-01 strings=77823 ok t=1s
+osm d=3 beta=0.5 N=10000 seed=1 | Linf=2.45e-01 strings=77823 ok t=2s
+osm d=3 beta=0.5 N=10000 seed=2 | Linf=2.60e-01 strings=77823 ok t=1s
+osm d=3 beta=0.5 N=100000 seed=0 | Linf=1.25e-01 strings=77823 ok t=2s
+osm d=3 beta=0.5 N=100000 seed=1 | Linf=1.23e-01 strings=77823 ok t=1s
+osm d=3 beta=0.5 N=100000 seed=2 | Linf=1.31e-01 strings=77823 ok t=3s
+osm d=3 beta=0.5 N=1000000 seed=0 | Linf=7.06e-02 strings=77823 ok t=2s
+osm d=3 beta=0.5 N=1000000 seed=1 | Linf=6.94e-02 strings=77823 ok t=2s
+osm d=3 beta=0.5 N=1000000 seed=2 | Linf=7.27e-02 strings=77823 ok t=2s
+osm d=3 beta=0.5 N=10000000 seed=0 | Linf=5.75e-02 strings=77823 ok t=3s
+osm d=3 beta=0.5 N=10000000 seed=1 | Linf=5.74e-02 strings=77823 ok t=2s
+osm d=3 beta=0.5 N=10000000 seed=2 | Linf=5.81e-02 strings=77823 ok t=2s
+osm d=3 beta=0.5 N=100000000 seed=0 | Linf=5.69e-02 strings=77823 ok t=3s
+osm d=3 beta=0.5 N=100000000 seed=1 | Linf=5.69e-02 strings=77823 ok t=3s
+osm d=3 beta=0.5 N=100000000 seed=2 | Linf=5.71e-02 strings=77823 ok t=3s
+osm d=3 beta=0.5 N=1000000000 seed=0 | Linf=5.68e-02 strings=77823 ok t=5s
+osm d=3 beta=0.5 N=1000000000 seed=1 | Linf=5.68e-02 strings=77823 ok t=5s
+osm d=3 beta=0.5 N=1000000000 seed=2 | Linf=5.69e-02 strings=77823 ok t=4s
+osm d=3 beta=0.5 N=10000000000 seed=0 | Linf=5.68e-02 strings=77823 ok t=6s
+osm d=3 beta=0.5 N=10000000000 seed=1 | Linf=5.68e-02 strings=77823 ok t=6s
+osm d=3 beta=0.5 N=10000000000 seed=2 | Linf=5.68e-02 strings=77823 ok t=6s
+osm d=3 beta=0.5 N=inf seed=0 | Linf=5.68e-02 strings=77823 ok t=1s
+osm d=3 beta=1 N=100 seed=0 | Linf=9.44e-01 strings=77823 ok t=1s
+osm d=3 beta=1 N=100 seed=1 | Linf=9.39e-01 strings=77823 ok t=1s
+osm d=3 beta=1 N=100 seed=2 | Linf=9.58e-01 strings=77823 ok t=1s
+osm d=3 beta=1 N=1000 seed=0 | Linf=8.36e-01 strings=77823 ok t=1s
+osm d=3 beta=1 N=1000 seed=1 | Linf=8.32e-01 strings=77823 ok t=1s
+osm d=3 beta=1 N=1000 seed=2 | Linf=8.51e-01 strings=77823 ok t=2s
+osm d=3 beta=1 N=10000 seed=0 | Linf=6.97e-01 strings=77823 ok t=2s
+osm d=3 beta=1 N=10000 seed=1 | Linf=6.94e-01 strings=77823 ok t=2s
+osm d=3 beta=1 N=10000 seed=2 | Linf=7.03e-01 strings=77823 ok t=1s
+osm d=3 beta=1 N=100000 seed=0 | Linf=6.43e-01 strings=77823 ok t=2s
+osm d=3 beta=1 N=100000 seed=1 | Linf=6.33e-01 strings=77823 ok t=2s
+osm d=3 beta=1 N=100000 seed=2 | Linf=6.53e-01 strings=77823 ok t=3s
+osm d=3 beta=1 N=1000000 seed=0 | Linf=6.55e-01 strings=77823 ABNORMAL:  t=3s
+osm d=3 beta=1 N=1000000 seed=1 | Linf=6.51e-01 strings=77823 ABNORMAL:  t=4s
+osm d=3 beta=1 N=1000000 seed=2 | Linf=6.58e-01 strings=77823 ok t=2s
+osm d=3 beta=1 N=10000000 seed=0 | Linf=6.59e-01 strings=77823 ok t=3s
+osm d=3 beta=1 N=10000000 seed=1 | Linf=6.58e-01 strings=77823 ok t=3s
+osm d=3 beta=1 N=10000000 seed=2 | Linf=6.60e-01 strings=77823 ok t=3s
+osm d=3 beta=1 N=100000000 seed=0 | Linf=6.61e-01 strings=77823 ok t=4s
+osm d=3 beta=1 N=100000000 seed=1 | Linf=6.61e-01 strings=77823 ok t=3s
+osm d=3 beta=1 N=100000000 seed=2 | Linf=6.61e-01 strings=77823 ok t=4s
+osm d=3 beta=1 N=1000000000 seed=0 | Linf=6.61e-01 strings=77823 ok t=5s
+osm d=3 beta=1 N=1000000000 seed=1 | Linf=6.61e-01 strings=77823 ok t=4s
+osm d=3 beta=1 N=1000000000 seed=2 | Linf=6.61e-01 strings=77823 ok t=5s
+osm d=3 beta=1 N=10000000000 seed=0 | Linf=6.61e-01 strings=77823 ok t=6s
+osm d=3 beta=1 N=10000000000 seed=1 | Linf=6.61e-01 strings=77823 ok t=6s
+osm d=3 beta=1 N=10000000000 seed=2 | Linf=6.61e-01 strings=77823 ABNORMAL:  t=7s
+osm d=3 beta=1 N=inf seed=0 | Linf=6.61e-01 strings=77823 ok t=1s
+osm d=3 beta=2 N=100 seed=0 | Linf=1.93e+00 strings=77823 ok t=1s
+osm d=3 beta=2 N=100 seed=1 | Linf=1.93e+00 strings=77823 ok t=1s
+osm d=3 beta=2 N=100 seed=2 | Linf=1.94e+00 strings=77823 ok t=1s
+osm d=3 beta=2 N=1000 seed=0 | Linf=1.82e+00 strings=77823 ok t=2s
+osm d=3 beta=2 N=1000 seed=1 | Linf=1.82e+00 strings=77823 ok t=2s
+osm d=3 beta=2 N=1000 seed=2 | Linf=1.83e+00 strings=77823 ok t=1s
+osm d=3 beta=2 N=10000 seed=0 | Linf=1.73e+00 strings=77823 ok t=2s
+osm d=3 beta=2 N=10000 seed=1 | Linf=1.71e+00 strings=77823 ok t=2s
+osm d=3 beta=2 N=10000 seed=2 | Linf=1.74e+00 strings=77823 ok t=2s
+osm d=3 beta=2 N=100000 seed=0 | Linf=1.79e+00 strings=77823 ok t=2s
+osm d=3 beta=2 N=100000 seed=1 | Linf=1.79e+00 strings=77823 ok t=2s
+osm d=3 beta=2 N=100000 seed=2 | Linf=1.80e+00 strings=77823 ABNORMAL:  t=3s
+osm d=3 beta=2 N=1000000 seed=0 | Linf=1.83e+00 strings=77823 ok t=2s
+osm d=3 beta=2 N=1000000 seed=1 | Linf=1.83e+00 strings=77823 ok t=3s
+osm d=3 beta=2 N=1000000 seed=2 | Linf=1.83e+00 strings=77823 ok t=3s
+osm d=3 beta=2 N=10000000 seed=0 | Linf=1.85e+00 strings=77823 ok t=3s
+osm d=3 beta=2 N=10000000 seed=1 | Linf=1.85e+00 strings=77823 ok t=3s
+osm d=3 beta=2 N=10000000 seed=2 | Linf=1.85e+00 strings=77823 ok t=3s
+osm d=3 beta=2 N=100000000 seed=0 | Linf=1.85e+00 strings=77823 ok t=4s
+osm d=3 beta=2 N=100000000 seed=1 | Linf=1.85e+00 strings=77823 ok t=4s
+osm d=3 beta=2 N=100000000 seed=2 | Linf=1.85e+00 strings=77823 ok t=4s
+osm d=3 beta=2 N=1000000000 seed=0 | Linf=1.86e+00 strings=77823 ABNORMAL:  t=7s
+osm d=3 beta=2 N=1000000000 seed=1 | Linf=1.86e+00 strings=77823 ok t=6s
+osm d=3 beta=2 N=1000000000 seed=2 | Linf=1.86e+00 strings=77823 ok t=6s
+osm d=3 beta=2 N=10000000000 seed=0 | Linf=1.86e+00 strings=77823 ok t=7s
+osm d=3 beta=2 N=10000000000 seed=1 | Linf=1.86e+00 strings=77823 ok t=7s
+osm d=3 beta=2 N=10000000000 seed=2 | Linf=1.86e+00 strings=77823 ok t=7s
+osm d=3 beta=2 N=inf seed=0 | Linf=1.86e+00 strings=77823 ok t=2s
+osm d=3 beta=4 N=100 seed=0 | Linf=3.93e+00 strings=77823 ok t=1s
+osm d=3 beta=4 N=100 seed=1 | Linf=3.92e+00 strings=77823 ok t=2s
+osm d=3 beta=4 N=100 seed=2 | Linf=3.94e+00 strings=77823 ok t=1s
+osm d=3 beta=4 N=1000 seed=0 | Linf=3.82e+00 strings=77823 ok t=2s
+osm d=3 beta=4 N=1000 seed=1 | Linf=3.81e+00 strings=77823 ABNORMAL:  t=3s
+osm d=3 beta=4 N=1000 seed=2 | Linf=3.82e+00 strings=77823 ok t=1s
+osm d=3 beta=4 N=10000 seed=0 | Linf=3.73e+00 strings=77823 ok t=2s
+osm d=3 beta=4 N=10000 seed=1 | Linf=3.72e+00 strings=77823 ok t=3s
+osm d=3 beta=4 N=10000 seed=2 | Linf=3.74e+00 strings=77823 ok t=2s
+osm d=3 beta=4 N=100000 seed=0 | Linf=3.81e+00 strings=77823 ok t=3s
+osm d=3 beta=4 N=100000 seed=1 | Linf=3.80e+00 strings=77823 ok t=2s
+osm d=3 beta=4 N=100000 seed=2 | Linf=3.81e+00 strings=77823 ok t=2s
+osm d=3 beta=4 N=1000000 seed=0 | Linf=3.85e+00 strings=77823 ok t=3s
+osm d=3 beta=4 N=1000000 seed=1 | Linf=3.85e+00 strings=77823 ok t=2s
+osm d=3 beta=4 N=1000000 seed=2 | Linf=3.85e+00 strings=77823 ok t=2s
+osm d=3 beta=4 N=10000000 seed=0 | Linf=3.87e+00 strings=77823 ok t=4s
+osm d=3 beta=4 N=10000000 seed=1 | Linf=3.87e+00 strings=77823 ABNORMAL:  t=4s
+osm d=3 beta=4 N=10000000 seed=2 | Linf=3.87e+00 strings=77823 ok t=3s
+osm d=3 beta=4 N=100000000 seed=0 | Linf=3.87e+00 strings=77823 ABNORMAL:  t=6s
+osm d=3 beta=4 N=100000000 seed=1 | Linf=3.87e+00 strings=77823 ok t=4s
+osm d=3 beta=4 N=100000000 seed=2 | Linf=3.87e+00 strings=77823 ok t=4s
+osm d=3 beta=4 N=1000000000 seed=0 | Linf=3.88e+00 strings=77823 ok t=5s
+osm d=3 beta=4 N=1000000000 seed=1 | Linf=3.88e+00 strings=77823 ok t=5s
+osm d=3 beta=4 N=1000000000 seed=2 | Linf=3.88e+00 strings=77823 ok t=5s
+osm d=3 beta=4 N=10000000000 seed=0 | Linf=3.88e+00 strings=77823 ok t=7s
+osm d=3 beta=4 N=10000000000 seed=1 | Linf=3.88e+00 strings=77823 ok t=7s
+osm d=3 beta=4 N=10000000000 seed=2 | Linf=3.88e+00 strings=77823 ok t=7s
+osm d=3 beta=4 N=inf seed=0 | Linf=3.88e+00 strings=77823 ok t=2s
+sdp k=3 beta=0.5 N=100 seed=0 | Linf=5.00e-01 strings=306621 optimal t=11s
+sdp k=3 beta=0.5 N=100 seed=1 | Linf=5.00e-01 strings=306621 optimal t=11s
+sdp k=3 beta=0.5 N=100 seed=2 | Linf=5.00e-01 strings=306621 optimal t=11s
+sdp k=3 beta=0.5 N=1000 seed=0 | Linf=5.00e-01 strings=306621 optimal t=18s
+sdp k=3 beta=0.5 N=1000 seed=1 | Linf=5.00e-01 strings=306621 optimal t=18s
+sdp k=3 beta=0.5 N=1000 seed=2 | Linf=5.00e-01 strings=306621 optimal t=19s
+sdp k=3 beta=0.5 N=10000 seed=0 | Linf=1.06e+00 strings=306621 optimal t=29s
+sdp k=3 beta=0.5 N=10000 seed=1 | Linf=3.06e+00 strings=306621 optimal t=29s
+sdp k=3 beta=0.5 N=10000 seed=2 | Linf=2.22e+00 strings=306621 optimal t=30s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=100000 seed=0 | Linf=1.58e-01 strings=306621 optimal_inaccurate t=46s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=100000 seed=1 | Linf=1.68e-01 strings=306621 optimal_inaccurate t=46s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=100000 seed=2 | Linf=1.14e-01 strings=306621 optimal_inaccurate t=46s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=1000000 seed=0 | Linf=1.20e-02 strings=306621 optimal_inaccurate t=72s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=1000000 seed=1 | Linf=1.43e-02 strings=306621 optimal_inaccurate t=70s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=1000000 seed=2 | Linf=1.34e-02 strings=306621 optimal_inaccurate t=75s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=10000000 seed=0 | Linf=3.07e-03 strings=306621 optimal_inaccurate t=115s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=10000000 seed=1 | Linf=2.41e-03 strings=306621 optimal_inaccurate t=115s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=10000000 seed=2 | Linf=2.92e-03 strings=306621 optimal_inaccurate t=120s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=100000000 seed=0 | Linf=8.23e-04 strings=306621 optimal_inaccurate t=189s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=100000000 seed=1 | Linf=6.28e-04 strings=306621 optimal_inaccurate t=182s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=100000000 seed=2 | Linf=7.62e-04 strings=306621 optimal_inaccurate t=176s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=1000000000 seed=0 | Linf=2.56e-04 strings=306621 optimal_inaccurate t=281s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=1000000000 seed=1 | Linf=1.97e-04 strings=306621 optimal_inaccurate t=273s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=1000000000 seed=2 | Linf=2.27e-04 strings=306621 optimal_inaccurate t=293s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=10000000000 seed=0 | Linf=7.85e-05 strings=306621 optimal_inaccurate t=407s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=10000000000 seed=1 | Linf=6.24e-05 strings=306621 optimal_inaccurate t=417s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=0.5 N=10000000000 seed=2 | Linf=7.17e-05 strings=306621 optimal_inaccurate t=415s
+ARPACK error -1: No convergence (9861 iterations, 0/1 eigenvectors converged)
+sdp k=3 beta=0.5 N=inf seed=0 | Linf=2.42e-11 strings=306621 optimal t=51s
+sdp k=3 beta=1 N=100 seed=0 | Linf=1.00e+00 strings=306621 optimal t=13s
+sdp k=3 beta=1 N=100 seed=1 | Linf=1.00e+00 strings=306621 optimal t=11s
+sdp k=3 beta=1 N=100 seed=2 | Linf=1.00e+00 strings=306621 optimal t=11s
+sdp k=3 beta=1 N=1000 seed=0 | Linf=1.00e+00 strings=306621 optimal t=17s
+sdp k=3 beta=1 N=1000 seed=1 | Linf=1.00e+00 strings=306621 optimal t=17s
+sdp k=3 beta=1 N=1000 seed=2 | Linf=1.00e+00 strings=306621 optimal t=17s
+sdp k=3 beta=1 N=10000 seed=0 | Linf=1.00e+00 strings=306621 optimal t=28s
+sdp k=3 beta=1 N=10000 seed=1 | Linf=1.00e+00 strings=306621 optimal t=11s
+sdp k=3 beta=1 N=10000 seed=2 | Linf=1.00e+00 strings=306621 optimal t=9s
+sdp k=3 beta=1 N=100000 seed=0 | Linf=1.40e+00 strings=306621 optimal t=9s
+sdp k=3 beta=1 N=100000 seed=1 | Linf=1.34e+00 strings=306621 optimal t=8s
+sdp k=3 beta=1 N=100000 seed=2 | Linf=1.24e+00 strings=306621 optimal t=8s
+sdp k=3 beta=1 N=1000000 seed=0 | Linf=1.54e+00 strings=306621 optimal t=10s
+sdp k=3 beta=1 N=1000000 seed=1 | Linf=1.81e+00 strings=306621 optimal t=10s
+sdp k=3 beta=1 N=1000000 seed=2 | Linf=1.45e+00 strings=306621 optimal t=10s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=10000000 seed=0 | Linf=5.38e-02 strings=306621 optimal_inaccurate t=12s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=10000000 seed=1 | Linf=9.81e-03 strings=306621 optimal_inaccurate t=12s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=10000000 seed=2 | Linf=5.11e-02 strings=306621 optimal_inaccurate t=12s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=100000000 seed=0 | Linf=1.12e-02 strings=306621 optimal_inaccurate t=12s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=100000000 seed=1 | Linf=2.92e-03 strings=306621 optimal_inaccurate t=12s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=100000000 seed=2 | Linf=1.04e-02 strings=306621 optimal_inaccurate t=12s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=1000000000 seed=0 | Linf=2.36e-03 strings=306621 optimal_inaccurate t=13s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=1000000000 seed=1 | Linf=1.30e-03 strings=306621 optimal_inaccurate t=13s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=1000000000 seed=2 | Linf=2.16e-03 strings=306621 optimal_inaccurate t=14s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=10000000000 seed=0 | Linf=5.25e-04 strings=306621 optimal_inaccurate t=20s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=10000000000 seed=1 | Linf=3.18e-04 strings=306621 optimal_inaccurate t=28s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=1 N=10000000000 seed=2 | Linf=4.26e-04 strings=306621 optimal_inaccurate t=18s
+ARPACK error -1: No convergence (9861 iterations, 0/1 eigenvectors converged)
+sdp k=3 beta=1 N=inf seed=0 | Linf=1.52e-10 strings=306621 optimal t=50s
+sdp k=3 beta=2 N=100 seed=0 | Linf=2.00e+00 strings=306621 optimal t=12s
+sdp k=3 beta=2 N=100 seed=1 | Linf=2.00e+00 strings=306621 optimal t=10s
+sdp k=3 beta=2 N=100 seed=2 | Linf=2.00e+00 strings=306621 optimal t=10s
+sdp k=3 beta=2 N=1000 seed=0 | Linf=2.00e+00 strings=306621 optimal t=5s
+sdp k=3 beta=2 N=1000 seed=1 | Linf=2.00e+00 strings=306621 optimal t=5s
+ARPACK error -1: No convergence (6001 iterations, 0/1 eigenvectors converged)
+sdp k=3 beta=2 N=1000 seed=2 | Linf=2.00e+00 strings=306621 optimal t=20s
+sdp k=3 beta=2 N=10000 seed=0 | Linf=2.00e+00 strings=306621 optimal t=7s
+sdp k=3 beta=2 N=10000 seed=1 | Linf=2.00e+00 strings=306621 optimal t=8s
+sdp k=3 beta=2 N=10000 seed=2 | Linf=2.00e+00 strings=306621 optimal t=8s
+sdp k=3 beta=2 N=100000 seed=0 | Linf=2.00e+00 strings=306621 optimal t=12s
+sdp k=3 beta=2 N=100000 seed=1 | Linf=2.00e+00 strings=306621 optimal t=7s
+sdp k=3 beta=2 N=100000 seed=2 | Linf=1.99e+00 strings=306621 optimal t=6s
+sdp k=3 beta=2 N=1000000 seed=0 | Linf=7.30e-01 strings=306621 optimal t=7s
+sdp k=3 beta=2 N=1000000 seed=1 | Linf=9.05e-01 strings=306621 optimal t=6s
+sdp k=3 beta=2 N=1000000 seed=2 | Linf=9.01e-01 strings=306621 optimal t=7s
+sdp k=3 beta=2 N=10000000 seed=0 | Linf=2.08e-01 strings=306621 optimal t=8s
+sdp k=3 beta=2 N=10000000 seed=1 | Linf=9.17e-02 strings=306621 optimal t=7s
+sdp k=3 beta=2 N=10000000 seed=2 | Linf=1.63e-01 strings=306621 optimal t=8s
+sdp k=3 beta=2 N=100000000 seed=0 | Linf=7.69e-01 strings=306621 optimal t=9s
+sdp k=3 beta=2 N=100000000 seed=1 | Linf=8.47e-01 strings=306621 optimal t=8s
+sdp k=3 beta=2 N=100000000 seed=2 | Linf=6.48e-01 strings=306621 optimal t=9s
+sdp k=3 beta=2 N=1000000000 seed=0 | Linf=1.27e+00 strings=306621 optimal t=10s
+sdp k=3 beta=2 N=1000000000 seed=1 | Linf=1.62e+00 strings=306621 optimal t=9s
+sdp k=3 beta=2 N=1000000000 seed=2 | Linf=9.73e-01 strings=306621 optimal t=10s
+sdp k=3 beta=2 N=10000000000 seed=0 | Linf=9.46e-01 strings=306621 optimal t=13s
+Strange behavior : primal < dual :: line 158 in sdpa_solve.cpp
+sdp k=3 beta=2 N=10000000000 seed=1 | Linf=1.55e+00 strings=306621 optimal_inaccurate t=10s
+sdp k=3 beta=2 N=10000000000 seed=2 | Linf=7.99e-01 strings=306621 optimal t=11s
+ARPACK error -1: No convergence (9861 iterations, 0/1 eigenvectors converged)
+sdp k=3 beta=2 N=inf seed=0 | Linf=1.43e-08 strings=306621 optimal t=50s
+sdp k=3 beta=4 N=100 seed=0 | Linf=4.00e+00 strings=306621 optimal t=12s
+ARPACK error -1: No convergence (5581 iterations, 0/1 eigenvectors converged)
+sdp k=3 beta=4 N=100 seed=1 | Linf=4.00e+00 strings=306621 optimal t=22s
+sdp k=3 beta=4 N=100 seed=2 | Linf=4.00e+00 strings=306621 optimal t=10s
+sdp k=3 beta=4 N=1000 seed=0 | Linf=4.00e+00 strings=306621 optimal t=4s
+ARPACK error -1: No convergence (5801 iterations, 0/1 eigenvectors converged)
+sdp k=3 beta=4 N=1000 seed=1 | Linf=4.00e+00 strings=306621 optimal t=18s
+sdp k=3 beta=4 N=1000 seed=2 | Linf=4.00e+00 strings=306621 optimal t=5s
+sdp k=3 beta=4 N=10000 seed=0 | Linf=4.00e+00 strings=306621 optimal t=6s
+sdp k=3 beta=4 N=10000 seed=1 | Linf=4.00e+00 strings=306621 optimal t=9s
+sdp k=3 beta=4 N=10000 seed=2 | Linf=4.00e+00 strings=306621 optimal t=7s
+sdp k=3 beta=4 N=100000 seed=0 | Linf=4.00e+00 strings=306621 optimal t=6s
+sdp k=3 beta=4 N=100000 seed=1 | Linf=4.00e+00 strings=306621 optimal t=10s
+ARPACK error -1: No convergence (6421 iterations, 0/1 eigenvectors converged)
+sdp k=3 beta=4 N=100000 seed=2 | Linf=4.00e+00 strings=306621 optimal t=16s
+sdp k=3 beta=4 N=1000000 seed=0 | Linf=3.94e+00 strings=306621 optimal t=6s
+sdp k=3 beta=4 N=1000000 seed=1 | Linf=3.75e+00 strings=306621 optimal t=6s
+sdp k=3 beta=4 N=1000000 seed=2 | Linf=3.85e+00 strings=306621 optimal t=6s
+sdp k=3 beta=4 N=10000000 seed=0 | Linf=2.71e+00 strings=306621 optimal t=6s
+sdp k=3 beta=4 N=10000000 seed=1 | Linf=2.45e+00 strings=306621 optimal t=6s
+sdp k=3 beta=4 N=10000000 seed=2 | Linf=3.10e+00 strings=306621 optimal t=6s
+sdp k=3 beta=4 N=100000000 seed=0 | Linf=2.13e+00 strings=306621 optimal t=6s
+sdp k=3 beta=4 N=100000000 seed=1 | Linf=1.89e+00 strings=306621 optimal t=6s
+sdp k=3 beta=4 N=100000000 seed=2 | Linf=2.51e+00 strings=306621 optimal t=7s
+sdp k=3 beta=4 N=1000000000 seed=0 | Linf=1.73e+00 strings=306621 optimal t=7s
+sdp k=3 beta=4 N=1000000000 seed=1 | Linf=1.50e+00 strings=306621 optimal t=7s
+sdp k=3 beta=4 N=1000000000 seed=2 | Linf=1.64e+00 strings=306621 optimal t=7s
+sdp k=3 beta=4 N=10000000000 seed=0 | Linf=1.12e+00 strings=306621 optimal t=8s
+sdp k=3 beta=4 N=10000000000 seed=1 | Linf=9.18e-01 strings=306621 optimal t=8s
+sdp k=3 beta=4 N=10000000000 seed=2 | Linf=1.16e+00 strings=306621 optimal t=8s
+sdp k=3 beta=4 N=inf seed=0 | Linf=2.30e-07 strings=306621 optimal t=33s

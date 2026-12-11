@@ -1,0 +1,8 @@
+# tfim n=12 beta=1.5: Gibbs state + data source in 11s
+beta=1.5 shots=inf seed=0 d=1 k=2 W=3 | Linf=1.101e+00 beta_hat=0.44931 loss=-4.2593329089e+01 grad=1.5e-08 it=35 ok | min eig(rho_W)=nan settings=0 bond=3 fd_err=5.9e-11 (|g|=4.3e-08) t=2s
+beta=1.5 shots=inf seed=0 d=2 k=3 W=5 | Linf=1.231e+00 beta_hat=0.47696 loss=-8.6139648765e+01 grad=4.1e-07 it=32 ok | min eig(rho_W)=nan settings=0 bond=6 fd_err=4.6e-08 (|g|=7.3e-07) t=3s
+beta=1.5 shots=inf seed=0 d=3 k=4 W=7 | Linf=1.311e+00 beta_hat=0.62000 loss=-1.5087635093e+02 grad=1.8e-06 it=30 ABNORMAL:  | min eig(rho_W)=nan settings=0 bond=9 fd_err=1.5e-07 (|g|=4.1e-06) t=10s
+beta=1.5 shots=inf seed=0 d=4 k=5 W=9 | Linf=1.326e+00 beta_hat=0.69915 loss=-2.3722224785e+02 grad=1.3e-06 it=37 ABNORMAL:  | min eig(rho_W)=nan settings=0 bond=20 fd_err=4.7e-07 (|g|=3.6e-06) t=25s
+beta=1.5 shots=inf seed=0 d=5 k=6 W=11 | Linf=1.344e+00 beta_hat=0.72753 loss=-3.4877040694e+02 grad=3.5e-06 it=61 ABNORMAL:  | min eig(rho_W)=nan settings=0 bond=32 fd_err=1.1e-06 (|g|=7.6e-06) t=90s
+beta=1.5 shots=inf seed=0 d=6 k=7 W=12 | Linf=1.360e+00 beta_hat=0.79247 loss=-5.0122101391e+02 grad=1.1e-06 it=46 ok | min eig(rho_W)=nan settings=0 bond=44 fd_err=2.9e-06 (|g|=2.7e-06) t=158s
+beta=1.5 shots=inf seed=0 d=7 k=8 W=12 | Linf=1.319e+00 beta_hat=0.85056 loss=-6.8872827038e+02 grad=5.0e-05 it=65 ok | min eig(rho_W)=nan settings=0 bond=53 fd_err=1.8e-05 (|g|=7.4e-05) t=414s

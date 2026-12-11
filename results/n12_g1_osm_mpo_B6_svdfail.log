@@ -1,0 +1,81 @@
+# tfim n=12 beta=1.0: Gibbs state + data source in 15s
+# warm start from results/n12_g1_osm_mpo_B.json (beta=1, d=5)
+beta=1 shots=inf seed=0 d=6 k=7 W=12 | Linf=3.819e-01 beta_hat=0.74525 loss=-3.4587357296e+02 grad=7.4e-07 it=43 ABNORMAL:  | min eig(rho_W)=nan settings=0 bond=41 fd_err=1.2e-06 (|g|=2.3e-06) t=279s
+
+Intel oneMKL ERROR: Parameter 4 was incorrect on entry to DLASCL.
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/home/abhijith/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/multiprocessing/pool.py", line 48, in mapstar
+    return list(map(*args))
+           ^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/src/gibbs_learn/osm.py", line 152, in _work
+    return _WORKER.dirs[j].loss_grad(th)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/src/gibbs_learn/osm_mpo.py", line 316, in loss_grad
+  File "/home/abhijith/Code/gibbs-learning-tests/src/gibbs_learn/osm_mpo.py", line 308, in loss
+    T = [f * c[self.d] if s == 0 else f for s, f in enumerate(F)]
+        ^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/src/gibbs_learn/osm_mpo.py", line 300, in score
+    else [0.0] + [(-1) ** (l + 1) / math.factorial(l) for l in range(1, d + 1)])
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/src/gibbs_learn/osm_mpo.py", line 149, in mpo_commutator
+    A[i + 1] = torch.einsum("ab,bijc->aijc", S.to(CDT)[:, None] * Vh, A[i + 1])
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/src/gibbs_learn/osm_mpo.py", line 137, in mpo_compress
+    return out
+               
+  File "/home/abhijith/Code/gibbs-learning-tests/src/gibbs_learn/osm_mpo.py", line 98, in _tsvd
+    inner = inner + torch.diag(gS.to(CDT) + torch.diagonal(skU) / (2 * Sc))
+       ^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/src/gibbs_learn/osm_mpo.py", line 55, in forward
+    U, S, Vh = scipy.linalg.svd(A.detach().numpy(), full_matrices=False, lapack_driver="gesvd")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+torch._C._LinAlgError: linalg.svd: The algorithm failed to converge because the input matrix is ill-conditioned or has too many repeated singular values (error code: 1).
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/abhijith/Code/gibbs-learning-tests/scripts/run_osm.py", line 151, in <module>
+    main()
+  File "/home/abhijith/Code/gibbs-learning-tests/scripts/run_osm.py", line 125, in main
+    th, info = P.solve(th, maxiter=args.maxiter, procs=args.procs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/src/gibbs_learn/osm_mpo.py", line 354, in solve
+    self.dirs.append(MPODirection(cache[(lo, hi)], lo, hi, m, a, self.V, d, coeffs, rtol))
+   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/src/gibbs_learn/osm.py", line 208, in solve
+    r = so.minimize(self.loss_grad, th0, jac=True, method="L-BFGS-B",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/.venv/lib/python3.11/site-packages/scipy/optimize/_minimize.py", line 784, in minimize
+    res = _minimize_lbfgsb(fun, x0, args, jac, bounds,
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/.venv/lib/python3.11/site-packages/scipy/optimize/_lbfgsb_py.py", line 469, in _minimize_lbfgsb
+    f, g = func_and_grad(x)
+           ^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/.venv/lib/python3.11/site-packages/scipy/optimize/_differentiable_functions.py", line 412, in fun_and_grad
+    self._update_fun()
+  File "/home/abhijith/Code/gibbs-learning-tests/.venv/lib/python3.11/site-packages/scipy/optimize/_differentiable_functions.py", line 362, in _update_fun
+    fx = self._wrapped_fun(self.x)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/.venv/lib/python3.11/site-packages/scipy/_lib/_util.py", line 603, in __call__
+    fx = self.f(np.copy(x), *self.args)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/.venv/lib/python3.11/site-packages/scipy/optimize/_optimize.py", line 80, in __call__
+    self._compute_if_needed(x, *args)
+  File "/home/abhijith/Code/gibbs-learning-tests/.venv/lib/python3.11/site-packages/scipy/optimize/_optimize.py", line 74, in _compute_if_needed
+    fg = self.fun(x, *args)
+         ^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/Code/gibbs-learning-tests/src/gibbs_learn/osm.py", line 188, in loss_grad
+    res = self._pool.map(_work, [(j, th) for j in range(len(self.dirs))], chunksize=1)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/multiprocessing/pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/abhijith/.local/share/uv/python/cpython-3.11.16-linux-x86_64-gnu/lib/python3.11/multiprocessing/pool.py", line 774, in get
+    raise self._value
+torch._C._LinAlgError: linalg.svd: The algorithm failed to converge because the input matrix is ill-conditioned or has too many repeated singular values (error code: 1).

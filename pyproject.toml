@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gibbs_learn"
+version = "0.1.0"
+description = "Hamiltonian learning from Gibbs-state Pauli expectation values, exact or shot-noisy"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.23", "scipy>=1.10", "qutip>=5", "cvxpy>=1.4", "sdpa-python", "cvxopt"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+tn = ["physics-tenpy>=1.0"]
+mpo = ["torch>=2.0"]  # CPU build: pip install torch --index-url https://download.pytorch.org/whl/cpu
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore:matplotlib not found:UserWarning"]

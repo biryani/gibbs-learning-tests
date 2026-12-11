@@ -1,0 +1,61 @@
+n=48: EEBData 2.6s (151264 distinct G strings), K sample 3000 terms 17.3s -> 1152171 distinct strings, rss 2.49GB
+  vs results/tn/disNNN_s7_n48_b1_chi128_dt0.05_o6.npz: max|diff| G strings 3.13e-13, K strings 5.11e-13 (35.9s)
+  vs results/tn/disNNN_s7_n48_b1_chi64_dt0.025_o6.npz: max|diff| G strings 5.40e-11, K strings 4.99e-11 (17.1s)
+windows: 136 light cones for d<=3, covered by 36 windows of W=13
+  lo=0: 1.74e-13 4.47e-11 (17.5s, rss 3.25GB)
+  lo=1: 1.74e-13 4.47e-11 (17.6s, rss 3.26GB)
+  lo=2: 1.74e-13 4.47e-11 (17.9s, rss 3.26GB)
+  lo=3: 1.74e-13 4.47e-11 (19.3s, rss 3.30GB)
+  lo=4: 1.75e-13 4.47e-11 (21.0s, rss 3.31GB)
+  lo=5: 1.75e-13 4.68e-11 (21.2s, rss 3.31GB)
+  lo=6: 1.75e-13 5.40e-11 (22.2s, rss 3.31GB)
+  lo=7: 1.75e-13 5.40e-11 (24.5s, rss 3.31GB)
+  lo=8: 1.75e-13 5.40e-11 (24.5s, rss 3.31GB)
+  lo=9: 1.75e-13 5.40e-11 (23.1s, rss 3.31GB)
+  lo=10: 1.75e-13 5.40e-11 (22.7s, rss 3.31GB)
+  lo=11: 1.75e-13 5.40e-11 (20.2s, rss 3.31GB)
+  lo=12: 1.75e-13 5.40e-11 (20.1s, rss 3.31GB)
+  lo=13: 1.75e-13 5.40e-11 (18.9s, rss 3.31GB)
+  lo=14: 1.75e-13 5.40e-11 (19.8s, rss 3.31GB)
+  lo=15: 1.75e-13 5.40e-11 (20.8s, rss 3.31GB)
+  lo=16: 1.75e-13 5.40e-11 (21.5s, rss 3.31GB)
+  lo=17: 1.75e-13 5.40e-11 (22.2s, rss 3.31GB)
+  lo=18: 1.81e-13 5.40e-11 (21.8s, rss 3.31GB)
+  lo=19: 1.81e-13 5.40e-11 (25.2s, rss 3.31GB)
+  lo=20: 1.82e-13 5.40e-11 (22.0s, rss 3.31GB)
+  lo=21: 1.82e-13 5.40e-11 (25.0s, rss 3.31GB)
+  lo=22: 1.82e-13 5.40e-11 (22.3s, rss 3.31GB)
+  lo=23: 1.82e-13 5.40e-11 (22.8s, rss 3.31GB)
+  lo=24: 1.82e-13 5.40e-11 (27.3s, rss 3.31GB)
+  lo=25: 1.82e-13 5.40e-11 (27.1s, rss 3.31GB)
+  lo=26: 1.82e-13 5.40e-11 (25.2s, rss 3.31GB)
+  lo=27: 1.82e-13 5.40e-11 (20.8s, rss 3.31GB)
+  lo=28: 4.43e-13 5.40e-11 (19.0s, rss 3.31GB)
+  lo=29: 8.21e-13 5.40e-11 (21.3s, rss 3.31GB)
+  lo=30: 8.21e-13 5.40e-11 (22.4s, rss 3.31GB)
+  lo=31: 8.21e-13 5.40e-11 (23.6s, rss 3.31GB)
+  lo=32: 8.21e-13 5.40e-11 (23.0s, rss 3.31GB)
+  lo=33: 8.21e-13 5.40e-11 (23.4s, rss 3.31GB)
+  lo=34: 8.21e-13 5.40e-11 (21.4s, rss 3.31GB)
+  lo=35: 8.21e-13 5.40e-11 (22.5s, rss 3.31GB)
+{
+ "ref": "results/tn/disNNN_s7_n48_b1_chi64_dt0.05_o6.npz",
+ "var": [
+  "results/tn/disNNN_s7_n48_b1_chi128_dt0.05_o6.npz",
+  "results/tn/disNNN_s7_n48_b1_chi64_dt0.025_o6.npz"
+ ],
+ "n": 48,
+ "results/tn/disNNN_s7_n48_b1_chi128_dt0.05_o6.npz": {
+  "sdp_G": 3.1323207006589577e-13,
+  "sdp_K": 5.110304579555892e-13,
+  "eval_time": 35.87192177772522,
+  "osm_windows": 8.205322627158457e-13
+ },
+ "results/tn/disNNN_s7_n48_b1_chi64_dt0.025_o6.npz": {
+  "sdp_G": 5.399022895424821e-11,
+  "sdp_K": 4.9936721424614916e-11,
+  "eval_time": 17.142495155334473,
+  "osm_windows": 5.3990444788822913e-11
+ },
+ "W": 13
+}

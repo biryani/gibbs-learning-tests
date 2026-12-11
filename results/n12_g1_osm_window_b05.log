@@ -1,0 +1,5 @@
+beta=0.5 r=1 W=3 | Linf=1.274e-02 beta_hat=0.49269 |grad(truth)|=1.3e+00 spread=3.4 loss=-5.8220012126e+01 grad=8.4e-09 it=25 ABNORMAL:  t=1s
+beta=0.5 r=2 W=5 | Linf=2.902e-04 beta_hat=0.49993 |grad(truth)|=3.0e-02 spread=6.0 loss=-5.9687176769e+01 grad=2.8e-09 it=24 ok t=1s
+beta=0.5 r=3 W=7 | Linf=9.872e-07 beta_hat=0.50000 |grad(truth)|=1.0e-04 spread=8.6 loss=-5.9690727569e+01 grad=6.2e-08 it=16 ABNORMAL:  t=2s
+beta=0.5 r=4 W=9 | Linf=2.733e-09 beta_hat=0.50000 |grad(truth)|=3.3e-08 spread=11.1 loss=-5.9690729433e+01 grad=1.2e-07 it=7 ok t=6s
+beta=0.5 r=5 W=11 | Linf=2.733e-09 beta_hat=0.50000 |grad(truth)|=2.3e-11 spread=13.7 loss=-5.9690729434e+01 grad=1.3e-07 it=2 ok t=270s
