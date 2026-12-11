@@ -69,6 +69,7 @@ L∞ error of the loss minimiser; window size W (largest dense matrix = 2^W) in 
 |---|---|---|---|
 | 0.5 | 1.6e-01 [W=3] | 9.8e-02 [W=5] | 5.7e-02 [W=7] |
 | 1.0 | 6.0e-01 [W=3] | 6.7e-01 [W=5] | 6.6e-01 [W=7] |
+| 2.0 | 1.6e+00 [W=3] | 1.7e+00 [W=5] | 1.9e+00 [W=7] |
 
 ## OSM optimiser comparison: Adam vs damped Newton (clean TFIM, n=12)
 
